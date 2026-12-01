@@ -261,7 +261,7 @@ footer{font-size:10px;color:#65717c}
  .tutor-ask-row input{width:100%;min-height:42px;font-size:16px}
  .tutor-ask-row>button{align-self:stretch;min-width:58px}
  .tutor-suggestions{gap:6px}.tutor-suggestions button{font-size:11px;min-height:34px}
- .reader-controls{position:static;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;padding:9px}
+ .reader-controls{position:sticky;top:0;z-index:35;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;padding:9px;margin:0 0 14px;background:rgba(255,250,251,.98);border:1px solid #eadde1;border-radius:10px;box-shadow:0 5px 16px rgba(50,25,35,.12);backdrop-filter:blur(10px)}
  .reader-controls button{min-height:42px;font-size:12px}
  .reader-controls label{width:100%;display:flex;justify-content:space-between;gap:8px;grid-column:span 2}
  .reader-controls label select{max-width:none;min-width:0;flex:1;min-height:40px}

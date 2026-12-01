@@ -20,7 +20,7 @@ const priorityMeta: Record<string, {label:string; description:string}> = {
  "D": {label:"Lowest priority",description:"Final supplementary revision"},
 };
 const allPriorityTopics = priorityData.topics as {id:string;subject:string;priority:string;title:string;status:string;notes:string}[];
-const topicNotes = topicNotesData.notes as Record<string,{summary:string;law:string[];cases:[string,string][];exam:string;ml:string}>;
+const topicNotes = topicNotesData.notes as unknown as Record<string,{summary:string;law:string[];cases:[string,string][];exam:string;ml:string}>;
 type TopicProgress = "Not started" | "Studying" | "Learned" | "Revised";
 const progressOptions:TopicProgress[]=["Not started","Studying","Learned","Revised"];
 const progressStorageKey="mission-llb-topic-progress-v1";

@@ -30,7 +30,7 @@ const officialSyllabusUrl="https://glckozhikode.ac.in/3-year-ll-b/";
 const semesterOnePapersUrl="https://scholar.uoc.ac.in/bitstreams/d8039016-8488-4bd1-bdb3-7e1411d679c8/download";
 const caseSearch:Record<string,string>={CP01:"Indian Contract Act offer acceptance consideration capacity free consent breach contract",CP02:"law of torts negligence vicarious liability strict liability absolute liability",CP03:"Indian Constitution fundamental rights Article 12 Article 14 Article 19 Article 21",CP04:"Hindu law Muslim law marriage divorce maintenance guardianship adoption",CP05:"Indian criminal law general principles mens rea actus reus general exceptions",OP01:"legal language legal drafting interpretation of statutes judicial decisions"};
 
-function makeTutorExplanation(topic:{title:string;priority:string},note:any){
+function makeTutorExplanation(topic:{title:string;priority:string},note:any):{intro:string;points:string[];cases:[string,string,string?][]}{
  if(!note) return {
   intro:`Hello! I'm your Mission LLB study tutor. Today we're starting “${topic.title}”. This is a ${topic.priority} priority topic. I'll guide you through its meaning, main legal rules and exam importance. The detailed verified note for this topic is still being prepared.`,
   points:[priorityStudyGuide[topic.priority]],
@@ -40,7 +40,7 @@ function makeTutorExplanation(topic:{title:string;priority:string},note:any){
  return {
   intro:`Hello! I'm your Mission LLB study tutor. Let's understand “${topic.title}” step by step. ${note.summary||""}`,
   points,
-  cases:(note.cases||[]).slice(0,3)
+  cases:((note.cases||[]).slice(0,3) as [string,string,string?][])
  };
 }
 

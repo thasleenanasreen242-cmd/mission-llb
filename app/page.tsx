@@ -62,7 +62,8 @@ export default function Home(){
  const [progressReady,setProgressReady]=useState(false);
  const [rewardMessage,setRewardMessage]=useState("");
  const [quizAnswers,setQuizAnswers]=useState<Record<number,number>>({});
- const [quizSubmitted,setQuizSubmitted]=useState(false);\n const [celebration,setCelebration]=useState(false);
+ const [quizSubmitted,setQuizSubmitted]=useState(false);
+ const [celebration,setCelebration]=useState(false);
  const [readerState,setReaderState]=useState<"idle"|"reading"|"paused">("idle");
  const [readerCharIndex,setReaderCharIndex]=useState(0);
  const [tutorSpeaking,setTutorSpeaking]=useState(false);

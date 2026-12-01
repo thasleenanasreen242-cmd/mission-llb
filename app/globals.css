@@ -83,3 +83,23 @@ footer{font-size:10px;color:#65717c}
 .tracked-topic-list select{flex:0 0 125px;max-width:45%;border:1px solid #dfe4e8;background:#fff;border-radius:6px;padding:7px 8px;color:#34414d;font:12px Arial,Helvetica,sans-serif;outline-color:#842e42}
 .tracked-topic-list select:focus{border-color:#842e42}
 @media(max-width:700px){.tracked-topic-list li{align-items:flex-start;gap:8px}.tracked-topic-list select{flex-basis:116px;font-size:11px;padding:7px 5px}.topic-progress-overview small{font-size:10px}}
+
+
+/* Clickable topic notes */
+.topic-open{display:inline-flex;align-items:center;gap:5px;border:0;background:transparent;padding:3px 0;text-align:left;color:#263746;font:600 14px/1.55 Arial,Helvetica,sans-serif}
+.topic-open:hover{color:var(--wine);text-decoration:underline}
+.topic-book-link{display:block;width:max-content;margin-top:3px;color:#8a5360;font-size:11px;text-decoration:none}
+.topic-book-link:hover{text-decoration:underline}
+.topic-backdrop{z-index:8}
+.topic-modal{width:min(760px,100%);max-height:90vh;overflow:auto}
+.topic-modal h4{font-size:14px;color:#263746;margin:23px 0 9px}
+.topic-modal ol{font-size:14px;line-height:1.8;color:#34414d}
+.case-list{display:grid;gap:9px}
+.case-item{border:1px solid #e7e9eb;border-radius:8px;padding:12px 14px;background:#fcfcfb}
+.case-item b{font-size:14px;color:#7c2d42}
+.case-item p{font-size:13px;line-height:1.7;color:#4e5b67;margin:5px 0 0}
+.study-exam,.study-malayalam,.note-pending{font-size:14px;line-height:1.8;color:#46535f;background:#faf7f5;border:1px solid #eee5df;border-radius:8px;padding:13px 15px}
+.study-malayalam{background:#f7f9fb;border-color:#e5ebef}
+.note-pending p{margin:7px 0 0}
+.topic-back{margin-top:18px;border:1px solid #842e42;background:#842e42;color:white;border-radius:7px;padding:10px 16px;font-size:13px}
+@media(max-width:700px){.topic-open{font-size:13px}.topic-modal{padding:25px 19px}.topic-modal ol{padding-left:20px}.case-item{padding:10px}.topic-book-link{font-size:10px}}

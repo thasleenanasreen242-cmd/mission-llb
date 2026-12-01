@@ -452,5 +452,714 @@
       "exam": "Describe the three-tier consumer redressal mechanism, complaint procedure and remedies under the 2019 Act.",
       "ml": "District, State, National Consumer Commissions എന്ന മൂന്ന് തലങ്ങളിലൂടെയാണ് consumer dispute പരിഹരിക്കുന്നത്. നിലവിലെ pecuniary limits പ്രത്യേകം പരിശോധിക്കുക."
     }
+  },
+  "contracts": {
+    "mveyo1rhr0fbr": {
+      "summary": "Offer (proposal) and acceptance are the first steps in forming an agreement. Under the Indian Contract Act, 1872, a proposal becomes a promise when accepted; a promise, supported by the other requirements in Section 10, may become a contract.",
+      "sections": [
+        "Section 2(a): proposal — willingness to do or abstain from doing something, signified with a view to obtaining the other person's assent.",
+        "Section 2(b): when the person to whom the proposal is made signifies assent, the proposal is accepted; an accepted proposal becomes a promise.",
+        "Sections 3–4: communication of proposal, acceptance and revocation, and when each communication is complete.",
+        "Sections 5–6: revocation of proposals and acceptances, and the recognised modes of revocation.",
+        "Section 7: acceptance must be absolute and unqualified, and expressed in a usual and reasonable manner unless the proposal prescribes a manner.",
+        "Section 8: performing the conditions of a proposal or accepting consideration offered with a proposal may amount to acceptance.",
+        "Section 9: promises may be express or implied."
+      ],
+      "law": [
+        "An offer must show a clear willingness to be bound once accepted. A mere statement of intention, supply of information, price quotation or invitation to negotiate is not necessarily an offer.",
+        "The offer must be communicated to the offeree. A person cannot accept an offer of which they have no knowledge.",
+        "Acceptance must correspond exactly with the offer. A conditional or altered response is generally a counter-offer, not acceptance of the original offer.",
+        "Acceptance must be communicated, unless the offeror has dispensed with communication or the offer invites acceptance by conduct/performance.",
+        "Postal rule: where post is an authorised mode, Section 4 makes acceptance complete against the proposer when it is put into transmission beyond the acceptor's control; against the acceptor when it reaches the proposer. Apply the statutory wording and distinguish revocation.",
+        "Instantaneous communication such as telephone is generally effective when acceptance is heard/communicated to the offeror, not merely when spoken.",
+        "An offer may be revoked before acceptance is complete against the proposer, subject to Sections 5 and 6. Acceptance may be revoked before it is complete against the acceptor.",
+        "Silence alone ordinarily does not amount to acceptance. The offeror cannot impose acceptance merely by saying that silence will be treated as consent."
+      ],
+      "explanation": [
+        "Step 1 — Identify the proposal: state exactly what the offeror promised and to whom it was made.",
+        "Step 2 — Check communication: show how and when the offeree learned of the offer.",
+        "Step 3 — Identify the acceptance: quote or describe the words/conduct relied on and decide whether it was absolute.",
+        "Step 4 — Fix the time of completion: apply Section 4 and distinguish post from telephone or other instantaneous communication.",
+        "Step 5 — Check revocation: decide whether withdrawal reached the other party in time under Sections 5 and 6.",
+        "Step 6 — Conclude whether there was a concluded agreement. Then separately test Section 10 essentials such as competent parties, free consent, lawful consideration and object."
+      ],
+      "cases": [
+        [
+          "Lalman Shukla v Gauri Dutt (1913)",
+          "A servant who searched for his employer's missing nephew was unaware of a reward announcement when he performed the act. The court held that knowledge of the offer is necessary for acceptance; he could not accept an offer he did not know existed."
+        ],
+        [
+          "Carlill v Carbolic Smoke Ball Co. (1893)",
+          "An advertisement promising a reward to anyone who used the smoke ball as directed and still caught influenza was treated as a unilateral offer to the world. Performance of the stated conditions constituted acceptance; separate notice of acceptance was unnecessary in the circumstances."
+        ],
+        [
+          "Bhagwandas Goverdhandas Kedia v Girdharilal Parshottamdas & Co. (1966)",
+          "The Supreme Court considered a contract made by telephone. For instantaneous communication, acceptance is complete when it is communicated/heard by the offeror; the postal rule does not apply in the same way."
+        ],
+        [
+          "Haridwar Singh v Bagun Sumbrui (1972)",
+          "The Supreme Court considered acceptance in the context of a government auction/tender and emphasised that the terms and communicated acceptance determine when a binding contract arises."
+        ],
+        [
+          "Felthouse v Bindley (1862)",
+          "A proposed sale could not be made binding merely by the offeror stating that silence would count as acceptance. Often cited for the general rule that silence is not acceptance."
+        ]
+      ],
+      "illustration": "A emails B: “I will sell my laptop for ₹30,000. Reply by 5 pm.” B replies at 4 pm: “I accept, provided you include the printer.” This is not an absolute acceptance; it is a counter-offer. If B instead replies “I accept your offer for ₹30,000” and the message reaches A before a valid revocation, acceptance is communicated. For a postal acceptance, apply Section 4's special rule; for a telephone acceptance, apply Bhagwandas Kedia.",
+      "exam": "15 marks: Explain the rules relating to communication, completion and revocation of offer and acceptance under Sections 3–6 of the Indian Contract Act, 1872, with case laws. 10 marks: Explain the essentials of a valid acceptance under Section 7. Problem: decide whether an acceptance by post/telephone/email was effective before revocation.",
+      "revision": [
+        "Offer + communication + absolute acceptance = agreement (subject to other validity requirements).",
+        "Sections 3–4: communication and completion.",
+        "Sections 5–6: revocation and its modes.",
+        "Section 7: absolute and unqualified acceptance.",
+        "Section 8: acceptance by conduct/performance.",
+        "Lalman Shukla: knowledge of offer is essential.",
+        "Bhagwandas Kedia: telephone acceptance effective when heard/communicated."
+      ],
+      "ml": "Offer എന്നത് മറ്റൊരാളുടെ assent നേടാൻ ഒരാൾ തന്റെ willingness വ്യക്തമാക്കുന്നതാണ്. ആ offer-ന്റെ നിബന്ധനകൾ മാറ്റമില്ലാതെ സമ്മതിക്കുന്നതാണ് acceptance. Offer അറിയാത്ത ഒരാൾക്ക് അത് accept ചെയ്യാൻ കഴിയില്ല. Post വഴി acceptance അയക്കുമ്പോൾ Section 4-ലെ പ്രത്യേക rule ബാധകമാണ്; telephone പോലുള്ള instantaneous communication-ൽ acceptance offeror കേൾക്കുമ്പോഴാണ് സാധാരണ complete ആകുന്നത്.",
+      "priorityDepth": "A+ — Full preparation: statutory provisions, step-by-step legal test, leading case briefs, problem application and 15-mark answer structure."
+    },
+    "mveyo1rhpf1sx": {
+      "summary": "An invitation to offer invites others to make offers; a general offer is addressed to the public and may be accepted by anyone who knows of it and fulfils its conditions.",
+      "sections": [
+        "Sections 2(a), 2(b): proposal and acceptance.",
+        "Section 8: acceptance by performing the conditions of a proposal."
+      ],
+      "law": [
+        "An invitation to offer is a preliminary communication inviting offers. Examples commonly include display of goods with price tags, catalogues, advertisements of sale and auction notices; context and wording may make a communication a true offer.",
+        "A general offer is made to the public at large. A person who knows of it may accept by performing the stipulated condition where the offer contemplates acceptance by performance.",
+        "A specific offer is made to an identified person or group and can ordinarily be accepted only by the person or persons to whom it is addressed.",
+        "A cross-offer occurs when two parties make identical offers to each other without knowledge of the other's offer. There is no acceptance and therefore no contract merely because the terms match.",
+        "A counter-offer changes the original terms and generally rejects the original offer; a mere request for information does not necessarily do so."
+      ],
+      "explanation": [
+        "Classify the communication by asking whether it shows final willingness to be bound or merely invites offers.",
+        "For a reward advertisement, check whether it contains definite terms, intention to be bound and an act that constitutes acceptance.",
+        "For cross-offers, check whether either offer was communicated and accepted; identical simultaneous offers are not acceptance of each other."
+      ],
+      "cases": [
+        [
+          "Harvey v Facey (1893)",
+          "A statement of the lowest price at which property would be sold was treated as information, not an offer capable of immediate acceptance."
+        ],
+        [
+          "Carlill v Carbolic Smoke Ball Co. (1893)",
+          "An advertisement with definite promise and conditions was a general/unilateral offer; performance amounted to acceptance."
+        ],
+        [
+          "Lalman Shukla v Gauri Dutt (1913)",
+          "A person must know of the reward offer before performing the act in acceptance."
+        ],
+        [
+          "Tinn v Hoffmann & Co. (1873)",
+          "Cross-offers do not create a contract because neither is an acceptance of the other."
+        ]
+      ],
+      "illustration": "A shop displays a television with a price. Ordinarily the display invites the customer to make an offer to buy; the shop may accept or reject that offer subject to consumer and other laws. By contrast, a clearly worded reward notice may be a general offer accepted by completing its conditions with knowledge of the offer.",
+      "exam": "Distinguish offer from invitation to offer. Explain general, specific, cross and counter offers with case laws.",
+      "revision": [
+        "Invitation to offer ≠ offer.",
+        "General offer: to public; accept by fulfilling conditions with knowledge.",
+        "Specific offer: only addressed offeree may accept.",
+        "Cross-offers: no contract without acceptance.",
+        "Counter-offer: variation ordinarily rejects original offer."
+      ],
+      "ml": "Invitation to offer എന്നത് മറ്റുള്ളവരോട് offer സമർപ്പിക്കാൻ ക്ഷണിക്കുന്നതാണ്; അത് തന്നെ final offer ആവണമെന്നില്ല. General offer പൊതുജനങ്ങളോടാണ്. Offer അറിയുന്ന വ്യക്തി അതിലെ നിബന്ധനകൾ പാലിച്ചാൽ acceptance ഉണ്ടാകാം.",
+      "priorityDepth": "A+ — Prepare distinctions, classifications, illustrations and at least four case principles."
+    },
+    "mveyo1rhp8tuj": {
+      "summary": "Section 11 states who is competent to contract. A person must have attained majority, be of sound mind and not be disqualified from contracting by any law.",
+      "sections": [
+        "Section 10: competent parties are essential to a valid contract.",
+        "Section 11: majority, sound mind and absence of legal disqualification.",
+        "Section 12: sound mind for the purpose of contracting.",
+        "Sections 68 and 183: limited statutory rules relevant to necessaries and an agent's capacity, as applicable."
+      ],
+      "law": [
+        "A minor's agreement is void ab initio under the leading Indian rule; it is not merely voidable at the minor's option.",
+        "A minor cannot ordinarily ratify the void agreement on attaining majority. A fresh enforceable contract after majority must satisfy ordinary requirements, including consideration unless an exception applies.",
+        "A minor may be a beneficiary and may receive benefits under a contract; the law does not prevent a minor from receiving a benefit.",
+        "There is no personal contractual liability for necessaries supplied to a minor; Section 68 permits reimbursement from the minor's property, not personal liability.",
+        "A person of unsound mind may contract during a lucid interval if capable of understanding the contract and forming a rational judgment as to its effect on their interests. Capacity is assessed at the time of contracting.",
+        "A person disqualified by law, such as under a specific statutory disability, cannot contract to the extent of that disqualification."
+      ],
+      "explanation": [
+        "First determine age under the applicable majority law.",
+        "Next assess mental capacity at the exact time of the transaction under Section 12.",
+        "Finally identify any statutory disqualification and whether the transaction is for the minor's benefit or involves necessaries."
+      ],
+      "cases": [
+        [
+          "Mohori Bibee v Dharmodas Ghose (1903)",
+          "The Privy Council held that a minor's mortgage was void and that the minor could not be made personally liable to repay the advance under the void transaction."
+        ],
+        [
+          "Srikakulam Subrahmanyam v Kurra Subba Rao (1948)",
+          "Recognised that a guardian's transaction on behalf of a minor may bind the minor's estate where it is within authority and for necessity or benefit."
+        ],
+        [
+          "Leslie v Sheill (1914)",
+          "A minor could not be made indirectly liable in tort to recover money lent under a void contract where the claim would enforce the contractual obligation."
+        ]
+      ],
+      "illustration": "A 16-year-old signs an agreement to borrow ₹50,000 for personal spending. The agreement is void against the minor. A shop supplying genuine necessaries may seek reimbursement from the minor's property under Section 68, but cannot impose ordinary personal contractual liability.",
+      "exam": "Explain the legal position of a minor's agreement and its effects. Discuss sound mind and persons disqualified by law.",
+      "revision": [
+        "Section 11: major + sound mind + not disqualified.",
+        "Section 12: capacity judged at time of contract.",
+        "Minor's agreement: void ab initio — Mohori Bibee.",
+        "No ratification of void minor agreement merely by attaining majority.",
+        "Section 68: necessaries reimbursed from property, not personal liability."
+      ],
+      "ml": "Section 11 പ്രകാരം major ആയിരിക്കണം, sound mind ഉണ്ടായിരിക്കണം, നിയമപരമായി disqualified ആകരുത്. Mohori Bibee കേസിൽ minor-ന്റെ agreement തുടക്കം മുതൽ void ആണെന്ന് വ്യക്തമാക്കി. Necessaries നൽകിയാൽ Section 68 പ്രകാരം minor-ന്റെ property-യിൽ നിന്ന് reimbursement ലഭിക്കാം; വ്യക്തിപരമായ liability അല്ല.",
+      "priorityDepth": "A+ — Learn the statutory test, effects of minority, exceptions/qualifications and case-law applications."
+    },
+    "mveyo1rhn5soh": {
+      "summary": "Consideration is the price for which the promise of the other is bought. Section 2(d) permits an act, abstinence or promise done at the desire of the promisor by the promisee or any other person.",
+      "sections": [
+        "Section 2(d): definition of consideration.",
+        "Section 25: agreement without consideration is void, subject to three statutory exceptions and saving provisions.",
+        "Section 10: consideration and lawful object are ordinarily required for a contract.",
+        "Section 23: consideration must be lawful."
+      ],
+      "law": [
+        "Consideration must move at the desire of the promisor; a voluntary act without that desire ordinarily does not qualify under Section 2(d).",
+        "It may move from the promisee or any other person. Indian law therefore differs from the strict English rule on the source of consideration.",
+        "Consideration may be past, present or future, provided it falls within Section 2(d).",
+        "Consideration need not be adequate, but inadequacy may be relevant to whether consent was freely given under the explanation to Section 25.",
+        "Section 25 exceptions: (1) written and registered promise based on natural love and affection between near relations; (2) promise to compensate wholly or partly for something voluntarily done or something the promisor was legally compellable to do; (3) written and signed promise to pay a time-barred debt.",
+        "A completed gift is not invalid merely for want of consideration. Section 25 also preserves certain existing rules concerning gifts.",
+        "Privity of contract: ordinarily only a party to a contract may sue upon it. Do not confuse this with Section 2(d), which permits consideration to move from a third person."
+      ],
+      "explanation": [
+        "Identify the promise and ask what was given, done, abstained from or promised in return.",
+        "Check whether it was at the promisor's desire.",
+        "Check that it is legally sufficient and lawful, though it need not be economically adequate.",
+        "If absent, test each Section 25 exception before concluding the agreement is void.",
+        "Separately ask whether the claimant is a party entitled to sue under privity rules."
+      ],
+      "cases": [
+        [
+          "Chinnaya v Ramaya (1882)",
+          "Illustrates that under Section 2(d), consideration may move from the promisee or any other person."
+        ],
+        [
+          "Durga Prasad v Baldeo (1880)",
+          "An act done at the desire of a third party, rather than at the promisor's desire, did not constitute consideration under Section 2(d)."
+        ],
+        [
+          "Kedarnath Bhattacharji v Gorie Mahomed (1886)",
+          "A promise to subscribe to a public fund became enforceable where liability was incurred on the faith of the promise."
+        ],
+        [
+          "Tweddle v Atkinson (1861)",
+          "English authority commonly used to explain privity: a person who was not a party could not sue on the contract, despite being intended to benefit."
+        ],
+        [
+          "M.C. Chacko v State Bank of Travancore (1969)",
+          "Supreme Court affirmed the general rule that a stranger to a contract cannot sue, subject to recognised exceptions."
+        ]
+      ],
+      "illustration": "A promises B ₹10,000 if B paints A's house. B paints at A's request: consideration exists. If B painted voluntarily before A requested it, the act may not satisfy Section 2(d). If C supplies the consideration at A's desire for A's promise to B, Indian Section 2(d) allows consideration to move from C, though privity to sue remains a separate issue.",
+      "exam": "Define consideration under Section 2(d). Explain its essentials, rules and exceptions under Section 25. Distinguish privity of contract from privity of consideration.",
+      "revision": [
+        "Section 2(d): at promisor's desire; promisee or any other person.",
+        "May be past, present or future.",
+        "Need not be adequate, but must be lawful.",
+        "Section 25: three principal exceptions.",
+        "Chinnaya: consideration may move from third person.",
+        "M.C. Chacko: stranger to contract ordinarily cannot sue."
+      ],
+      "ml": "Consideration എന്നത് promise-ന് പകരമായി ലഭിക്കുന്ന നിയമപരമായ പ്രതിഫലമാണ്. Section 2(d) പ്രകാരം അത് promisor-ന്റെ ആഗ്രഹപ്രകാരം ഉണ്ടായിരിക്കണം; promisee അല്ലെങ്കിൽ മറ്റൊരാൾ നൽകാം. Consideration ഇല്ലാത്ത agreement സാധാരണ void ആണെങ്കിലും Section 25-ൽ മൂന്ന് പ്രധാന exceptions ഉണ്ട്.",
+      "priorityDepth": "A+ — Full answer should cover definition, essentials, Section 25 exceptions, privity distinction and case comparison."
+    },
+    "mveyo1rh8tads": {
+      "summary": "Consent is free when it is not caused by coercion, undue influence, fraud, misrepresentation or mistake as described in Sections 14–22.",
+      "sections": [
+        "Section 13: consent — parties agree upon the same thing in the same sense (consensus ad idem).",
+        "Section 14: free consent.",
+        "Sections 15–18: coercion, undue influence, fraud and misrepresentation.",
+        "Sections 19 and 19A: voidability and court's power to set aside contracts induced by undue influence.",
+        "Sections 20–22: mistake."
+      ],
+      "law": [
+        "Coercion (Section 15): committing or threatening an act forbidden by the Indian Penal Code/Bharatiya Nyaya Sanhita as applicable, or unlawfully detaining or threatening to detain property, to cause a person to enter an agreement. The statutory text and amendments should be checked for the applicable date.",
+        "Undue influence (Section 16): one party is in a position to dominate the will of the other and uses that position to obtain an unfair advantage. The section identifies relationships and circumstances in which domination may arise.",
+        "Fraud (Section 17): includes specified intentional deception, active concealment, promise without intention to perform and other acts defined in the section. Mere silence is not ordinarily fraud unless there is a duty to speak or silence is equivalent to speech.",
+        "Misrepresentation (Section 18): includes an unwarranted positive assertion, breach of duty without intent to deceive that gains an advantage, and innocently causing a mistake as to the substance of the subject matter.",
+        "Under Section 19, contracts induced by coercion, fraud or misrepresentation are generally voidable at the option of the party whose consent was so caused, subject to statutory qualifications.",
+        "Section 19A empowers the court to set aside a contract induced by undue influence absolutely or on just terms.",
+        "A party whose consent was caused by fraud or misrepresentation may in the circumstances elect to insist on performance and be placed in the position they would have occupied if the representation were true."
+      ],
+      "explanation": [
+        "Ask whether there was consent under Section 13.",
+        "Identify the precise vitiating factor; do not use coercion, undue influence, fraud and misrepresentation as synonyms.",
+        "For undue influence, prove a position to dominate and use of that position to obtain unfair advantage; consider burden-shifting where the transaction appears unconscionable.",
+        "For fraud, address intention to deceive; for misrepresentation, address an inaccurate representation without the required fraudulent intent.",
+        "State the statutory consequence and available election/remedy."
+      ],
+      "cases": [
+        [
+          "Ranganayakamma v Alwar Setti (1889)",
+          "Widely cited for coercion where consent to an adoption was obtained by pressure involving refusal to return a deceased husband's body for cremation."
+        ],
+        [
+          "Subhas Chandra Das Mushib v Ganga Prosad Das Mushib (1967)",
+          "Supreme Court explained the elements of undue influence and the need to establish domination of will and unfair advantage."
+        ],
+        [
+          "Derry v Peek (1889)",
+          "Classic authority explaining fraudulent misrepresentation as a false representation made knowingly, without belief in its truth, or recklessly."
+        ],
+        [
+          "Ningawwa v Byrappa Shiddappa Hireknrabar (1968)",
+          "Supreme Court distinguished fraud as to the character of a document from fraud as to its contents and considered the effect on validity."
+        ]
+      ],
+      "illustration": "An elderly dependent person transfers property to a caregiver who dominates their decisions and secures a grossly one-sided bargain. Examine Section 16 and whether the caregiver used the dominant position to obtain an unfair advantage. If a seller knowingly lies about a material fact, analyse fraud under Section 17; if the seller honestly but wrongly states it, analyse misrepresentation under Section 18.",
+      "exam": "Explain free consent under Section 14. Distinguish coercion, undue influence, fraud and misrepresentation, with their legal effects and cases.",
+      "revision": [
+        "Section 13: same thing in same sense.",
+        "Section 14: free consent.",
+        "15 coercion; 16 undue influence; 17 fraud; 18 misrepresentation.",
+        "19: voidable for coercion/fraud/misrepresentation.",
+        "19A: court may set aside undue-influence contract.",
+        "Fraud requires intention; misrepresentation does not."
+      ],
+      "ml": "Free consent ഇല്ലെങ്കിൽ contract voidable ആകാം. Coercion എന്നത് നിയമവിരുദ്ധ സമ്മർദ്ദം; undue influence എന്നത് ഒരാളുടെ will dominate ചെയ്ത് unfair advantage നേടൽ; fraud ഉദ്ദേശപൂർവ്വമായ വഞ്ചന; misrepresentation തെറ്റായെങ്കിലും fraud ഉദ്ദേശമില്ലാത്ത representation ആണ്.",
+      "priorityDepth": "A+ — Prepare clear distinctions, statutory ingredients, consequences and case-based problem answers."
+    },
+    "mveyo1rh3r11m": {
+      "summary": "Mistake may affect validity where parties are mistaken about a fact essential to the agreement. Sections 20–22 distinguish bilateral and unilateral mistake and mistake of law.",
+      "sections": [
+        "Section 20: agreement void where both parties are under a mistake as to a matter of fact essential to the agreement.",
+        "Section 21: effect of mistake as to law.",
+        "Section 22: contract not voidable merely because one party is under a mistake as to a matter of fact."
+      ],
+      "law": [
+        "Bilateral mistake under Section 20: both parties must be mistaken about an essential fact. The agreement is void, not merely voidable.",
+        "A mistake as to the value of the subject matter is not, by itself, a mistake of an essential fact.",
+        "Section 21: mistake of Indian law does not make a contract voidable; mistake of foreign law is treated like a mistake of fact.",
+        "Section 22: a unilateral mistake of fact ordinarily does not make the contract voidable merely on that ground.",
+        "A mistake as to the identity of the person or nature of the document may raise separate common-law/equitable issues; state the facts and do not overgeneralise."
+      ],
+      "explanation": [
+        "Identify exactly what fact was mistaken.",
+        "Ask whether both parties shared the mistake or only one did.",
+        "Decide whether the fact was essential to the agreement, rather than merely affecting value or motive.",
+        "Apply Section 20, 21 or 22 and state whether the agreement is void or remains binding."
+      ],
+      "cases": [
+        [
+          "Couturier v Hastie (1856)",
+          "A contract concerning goods that had already ceased to exist was treated as void because the parties contracted under a fundamental common mistake as to existence."
+        ],
+        [
+          "Bell v Lever Brothers Ltd. (1932)",
+          "Explained the demanding threshold for a common mistake to make a contract void at common law; use alongside the wording of Section 20."
+        ],
+        [
+          "Raffles v Wichelhaus (1864)",
+          "Illustrates latent ambiguity and absence of consensus where parties attached different meanings to the same description of a ship."
+        ]
+      ],
+      "illustration": "A agrees to sell B a specific horse, both believing it is alive, but it had died before the agreement. If the existence of that specific horse is essential, Section 20 may make the agreement void. If only B mistakenly believes the horse is a different breed, Section 22 ordinarily prevents avoidance merely for unilateral mistake.",
+      "exam": "Explain the effect of mistake under Sections 20–22. Distinguish bilateral and unilateral mistake and mistake of law.",
+      "revision": [
+        "Section 20: bilateral essential fact mistake — void.",
+        "Section 21: Indian law mistake no relief; foreign law treated as fact.",
+        "Section 22: unilateral fact mistake ordinarily no avoidance.",
+        "Value mistake alone is not essential-fact mistake."
+      ],
+      "ml": "രണ്ട് കക്ഷികളും agreement-ന്റെ essential fact-നെക്കുറിച്ച് തെറ്റിദ്ധരിച്ചാൽ Section 20 പ്രകാരം agreement void ആകാം. ഒരാൾക്ക് മാത്രം factual mistake ഉണ്ടായാൽ Section 22 പ്രകാരം സാധാരണ contract voidable ആകില്ല. Indian law-നെക്കുറിച്ചുള്ള mistake-ന് Section 21 ബാധകം.",
+      "priorityDepth": "A+ — Master the section-wise distinction and apply it to short factual problems."
+    },
+    "mveyo1rhydhdr": {
+      "summary": "Section 23 identifies when consideration or object is unlawful. Agreements with unlawful consideration or object are void; Sections 24–30 address related categories of void agreements.",
+      "sections": [
+        "Section 23: lawful consideration and object.",
+        "Section 24: agreement void where unlawful consideration or object is inseparable and part of a single consideration/object.",
+        "Section 25: agreement without consideration, subject to exceptions.",
+        "Sections 26–30: restraint of marriage, trade and legal proceedings, uncertainty and wagers."
+      ],
+      "law": [
+        "An object or consideration is unlawful if it is forbidden by law, would defeat provisions of law, is fraudulent, involves injury to person or property, or is regarded by the court as immoral or opposed to public policy.",
+        "Under Section 24, where a single consideration or object is partly unlawful and the unlawful part cannot be separated, the agreement is void.",
+        "Section 25 states the general rule that an agreement without consideration is void, subject to its exceptions.",
+        "Section 26: agreements in restraint of marriage of an adult are void, subject to the statutory text.",
+        "Section 27: agreements in restraint of trade are void to the extent of restraint, subject to the recognised sale-of-goodwill exception and other applicable law.",
+        "Section 28: agreements absolutely restricting enforcement of rights through ordinary legal proceedings, or impermissibly limiting time/extinguishing rights, are void to the statutory extent; arbitration and statutory exceptions must be considered.",
+        "Section 29: agreements whose meaning is not certain or capable of being made certain are void.",
+        "Section 30: wagering agreements are void, subject to statutory exceptions and local gambling laws."
+      ],
+      "explanation": [
+        "Identify the consideration and object separately.",
+        "Test each against the five Section 23 categories.",
+        "If only part is unlawful, ask whether it can be separated under Section 24.",
+        "Then check whether a specific void-agreement section applies (25–30).",
+        "Conclude whether the whole agreement or only the offending part is unenforceable."
+      ],
+      "cases": [
+        [
+          "Gherulal Parakh v Mahadeodas Maiya (1959)",
+          "Supreme Court explained wagering agreements under Section 30 and considered the relationship between wagering and public policy."
+        ],
+        [
+          "Central Inland Water Transport Corporation v Brojo Nath Ganguly (1986)",
+          "An unconscionable clause in a standard-form employment contract was held opposed to public policy in the circumstances."
+        ],
+        [
+          "Niranjan Shankar Golikari v Century Spinning (1967)",
+          "Considered negative covenants during employment and the restraint-of-trade rule."
+        ],
+        [
+          "Superintendence Company of India v Krishan Murgai (1981)",
+          "Discussed post-employment restraints and Section 27."
+        ]
+      ],
+      "illustration": "A agrees to pay B to commit an offence: the object is forbidden by law and the agreement is void under Section 23. If a contract contains one lawful and one inseparable unlawful object, Section 24 may invalidate the whole agreement.",
+      "exam": "Explain lawful consideration and object under Section 23. Discuss agreements expressly declared void under Sections 24–30 with case laws.",
+      "revision": [
+        "Section 23: forbidden, defeats law, fraudulent, injury, immoral/public policy.",
+        "Section 24: inseparable unlawful part makes agreement void.",
+        "25: no consideration — exceptions.",
+        "26 marriage; 27 trade; 28 legal proceedings; 29 uncertainty; 30 wager."
+      ],
+      "ml": "Contract-ന്റെ consideration-ഉം object-ഉം lawful ആയിരിക്കണം. Section 23-ൽ പറയുന്ന forbidden by law, defeat of law, fraud, injury, immorality/public policy എന്നിവയിലൊന്ന് ഉണ്ടെങ്കിൽ agreement void ആകാം.",
+      "priorityDepth": "A+ — Learn Section 23 tests and the related void-agreement provisions with case-based illustrations."
+    },
+    "mveyo1rh3ajim": {
+      "summary": "A contract may be discharged by performance, agreement, impossibility/frustration, operation of law or breach. Section 56 governs subsequent impossibility and unlawfulness.",
+      "sections": [
+        "Section 37: obligation of parties to perform or offer to perform promises.",
+        "Sections 38 and 39: refusal of performance and refusal to perform wholly.",
+        "Sections 56–58: impossibility and reciprocal promises involving legal/illegal acts.",
+        "Sections 62–65: novation, rescission, alteration, remission and restitution."
+      ],
+      "law": [
+        "Performance discharges a contract when the parties perform their obligations in accordance with its terms.",
+        "A contract may be discharged by mutual agreement, including novation, rescission or alteration under Section 62, or remission under Section 63.",
+        "Section 56 makes an agreement to do an impossible act void; a contract becomes void when a subsequent event makes performance impossible or unlawful, where the event is not one the promisor could prevent.",
+        "Frustration is not established merely because performance becomes more expensive, difficult or commercially inconvenient. The event must fundamentally affect performance within the Section 56 doctrine.",
+        "Where a contract itself allocates the risk of an event, examine its terms and Section 32 on contingent contracts before applying Section 56.",
+        "Section 65 may require restoration of advantages received under an agreement discovered to be void or a contract that becomes void."
+      ],
+      "explanation": [
+        "Identify the mode of discharge alleged: performance, agreement, impossibility, operation of law or breach.",
+        "For frustration, identify the supervening event, timing, foreseeability/risk allocation and its effect on the very foundation of performance.",
+        "Distinguish Section 32 (contingent event governed by contract) from Section 56 (supervening impossibility by operation of law).",
+        "State consequences, including restitution under Section 65 where relevant."
+      ],
+      "cases": [
+        [
+          "Satyabrata Ghose v Mugneeram Bangur & Co. (1954)",
+          "Supreme Court held that Section 56 embodies the Indian law of frustration and 'impossible' is not confined to literal/physical impossibility; practical impossibility may suffice when the foundation is destroyed."
+        ],
+        [
+          "Energy Watchdog v CERC (2017)",
+          "Supreme Court distinguished force majeure clauses governed by Section 32 from frustration under Section 56; increased cost alone did not establish frustration."
+        ],
+        [
+          "Alopi Parshad & Sons Ltd. v Union of India (1960)",
+          "A rise in cost or commercial hardship does not by itself permit a court to rewrite a contract or excuse performance."
+        ]
+      ],
+      "illustration": "A hall is hired for a specific event, but before the event the hall is destroyed by an accidental fire. Performance may be frustrated under Section 56. If imported goods simply become more expensive due to market changes, that alone ordinarily does not frustrate the contract.",
+      "exam": "Explain the modes of discharge of contract. Discuss impossibility and frustration under Section 56 with leading Supreme Court cases.",
+      "revision": [
+        "Performance — Section 37.",
+        "Mutual agreement — Section 62; remission — Section 63.",
+        "Supervening impossibility — Section 56.",
+        "Contingency clause — Section 32.",
+        "Satyabrata Ghose: practical impossibility.",
+        "Energy Watchdog: increased cost alone not frustration."
+      ],
+      "ml": "Contract discharge ആകുന്നത് performance, mutual agreement, impossibility/frustration, operation of law അല്ലെങ്കിൽ breach വഴിയാണ്. Section 56 പ്രകാരം പിന്നീട് performance impossible അല്ലെങ്കിൽ unlawful ആകുമ്പോൾ contract void ആകാം. വെറും ചെലവ് കൂടിയത് മാത്രം frustration അല്ല.",
+      "priorityDepth": "A+ — Prepare a full essay on modes of discharge and a focused Section 56 case-law answer."
+    },
+    "mveyo1rhm24jv": {
+      "summary": "Breach occurs when a party fails or refuses to perform a contractual promise. It may be actual breach on the due date or anticipatory breach before performance becomes due.",
+      "sections": [
+        "Section 37: obligation to perform promises.",
+        "Section 39: effect of refusal to perform promise wholly.",
+        "Sections 73–75: compensation and remedies following breach/rescission."
+      ],
+      "law": [
+        "Actual breach occurs when a party fails to perform on the due date, performs defectively or disables themselves from performance when performance is due.",
+        "Anticipatory breach occurs before the due date when a party clearly refuses to perform the promise wholly or makes performance impossible by their own act.",
+        "Under Section 39, where a party refuses or disables themselves from performing the promise wholly, the promisee may put an end to the contract unless they have signified acquiescence in its continuance.",
+        "The innocent party may accept the repudiation and claim damages, or in appropriate circumstances affirm the contract and keep it alive, subject to limits and continuing obligations.",
+        "A mere expression of doubt or request to renegotiate is not necessarily a clear repudiation; examine words and conduct."
+      ],
+      "explanation": [
+        "Identify the contractual due date.",
+        "Ask whether non-performance has already occurred (actual breach) or repudiation occurred before due date (anticipatory).",
+        "For anticipatory breach, assess whether refusal is clear and goes to the whole promise under Section 39.",
+        "State whether the promisee accepted repudiation or affirmed the contract, and explain the remedy."
+      ],
+      "cases": [
+        [
+          "Hochster v De La Tour (1853)",
+          "A hirer repudiated a contract before the start date. The claimant could sue immediately without waiting for the date of performance."
+        ],
+        [
+          "Frost v Knight (1872)",
+          "An anticipatory refusal to perform a future promise gave the innocent party a cause of action before the due date."
+        ],
+        [
+          "Jamal v Moolla Dawood Sons & Co. (1915)",
+          "Indian authority relevant to damages and the consequences of breach; apply the statutory Sections 73–74 framework."
+        ]
+      ],
+      "illustration": "A agrees to deliver 100 bags of rice on 1 June. On 15 May, A unequivocally informs B that no rice will be delivered. B may treat this as anticipatory breach under Section 39 and claim an available remedy without waiting until 1 June, subject to the legal consequences of election.",
+      "exam": "Distinguish actual and anticipatory breach. Explain the rights of the promisee under Section 39 with cases.",
+      "revision": [
+        "Actual breach: failure on due date/performance defective.",
+        "Anticipatory breach: clear refusal before due date.",
+        "Section 39: promisee may put an end to contract unless acquiescence.",
+        "Hochster v De La Tour: immediate action after repudiation."
+      ],
+      "ml": "Actual breach performance due ആയപ്പോൾ സംഭവിക്കുന്നു. Anticipatory breach due date വരുന്നതിന് മുമ്പ് തന്നെ ഒരു party വ്യക്തമായി perform ചെയ്യില്ലെന്ന് അറിയിക്കുമ്പോഴാണ്. Section 39 പ്രകാരം promisee contract അവസാനിപ്പിച്ച് remedy തേടാം; എന്നാൽ contract തുടരാൻ സമ്മതിച്ചിട്ടുണ്ടോ എന്നും പരിശോധിക്കണം.",
+      "priorityDepth": "A+ — Prepare definitions, statutory rule, election of remedies and a problem question."
+    },
+    "mveyo1rhaavjr": {
+      "summary": "Sections 73–75 govern compensation for loss or damage caused by breach, stipulated sums/penalties and compensation after rightful rescission.",
+      "sections": [
+        "Section 73: compensation for loss or damage caused by breach; excludes remote and indirect loss.",
+        "Section 74: reasonable compensation where a sum is named or a penalty is stipulated, not exceeding the amount named.",
+        "Section 75: party rightfully rescinding a contract is entitled to compensation for damage sustained through non-fulfilment."
+      ],
+      "law": [
+        "The object of damages is generally compensatory: place the injured party, so far as money can, in the position they would have occupied had the contract been performed.",
+        "Section 73 allows loss that naturally arose in the usual course from the breach or which the parties knew, when contracting, to be likely to result from breach.",
+        "Remote and indirect loss is not recoverable under Section 73.",
+        "The claimant must establish loss and take reasonable steps to mitigate it; avoidable loss is not ordinarily shifted to the defaulting party.",
+        "Section 74 gives reasonable compensation, not exceeding the stipulated sum or penalty. The named sum is a ceiling, not automatically the amount payable in every case.",
+        "Specific performance and injunctions are equitable/statutory remedies governed principally by the Specific Relief Act, 1963; they are not the same as damages."
+      ],
+      "explanation": [
+        "Establish the breach and identify the claimant's loss.",
+        "Classify the loss as ordinary/natural or within the parties' contemplation when contracting.",
+        "Exclude remote or indirect loss and consider mitigation.",
+        "If the contract names a sum, apply Section 74: reasonable compensation up to the named amount.",
+        "Check whether a non-monetary remedy is available under the Specific Relief Act."
+      ],
+      "cases": [
+        [
+          "Hadley v Baxendale (1854)",
+          "Classic remoteness rule: recoverable losses are those arising naturally in the usual course or within the parties' reasonable contemplation because special circumstances were communicated."
+        ],
+        [
+          "Fateh Chand v Balkishan Das (1963)",
+          "Supreme Court held that Section 74 empowers reasonable compensation and the stipulated sum is a ceiling; courts must apply the statutory standard."
+        ],
+        [
+          "Maula Bux v Union of India (1969)",
+          "Discussed proof of loss and when the court may award reasonable compensation under Section 74."
+        ],
+        [
+          "Kailash Nath Associates v DDA (2015)",
+          "Supreme Court explained that Section 74 does not justify windfall compensation; loss or legal injury is ordinarily relevant, subject to cases where proof is difficult."
+        ]
+      ],
+      "illustration": "A supplier's ordinary delay causes the buyer to pay ₹5,000 more for replacement goods: this may be a natural loss. If the buyer claims lost profits from a special resale contract that the supplier was never told about, the loss may be too remote under Section 73.",
+      "exam": "Explain the principles governing damages for breach under Sections 73–75. Discuss remoteness and stipulated damages under Section 74 with cases.",
+      "revision": [
+        "Section 73: natural/known loss; no remote loss.",
+        "Hadley: ordinary loss + communicated special loss.",
+        "Mitigation: reasonable steps to reduce loss.",
+        "Section 74: reasonable compensation, ceiling is stipulated amount.",
+        "Fateh Chand and Kailash Nath: no automatic penalty/windfall."
+      ],
+      "ml": "Breach മൂലമുള്ള നഷ്ടത്തിന് compensation ആണ് damages-ന്റെ ലക്ഷ്യം. Section 73 പ്രകാരം സാധാരണയായി സ്വാഭാവികമായി ഉണ്ടായതോ contract ചെയ്യുമ്പോൾ parties-ന് അറിയാവുന്നതോ ആയ loss ലഭിക്കും; remote loss ലഭിക്കില്ല. Section 74-ൽ contract-ൽ തുക എഴുതിയിട്ടുണ്ടെങ്കിലും reasonable compensation മാത്രമേ ലഭിക്കൂ.",
+      "priorityDepth": "A+ — Full answer: Sections 73–75, remoteness, mitigation, stipulated damages and leading Supreme Court authorities."
+    },
+    "mveyo1rh162nl": {
+      "summary": "Hadley v Baxendale is the leading case on remoteness of contractual damages and is reflected in the two-limb approach under Section 73.",
+      "sections": [
+        "Section 73, Indian Contract Act, 1872: compensation for loss or damage caused by breach; remote and indirect loss excluded."
+      ],
+      "law": [
+        "First limb: loss arising naturally, according to the usual course of things, from the breach is generally recoverable.",
+        "Second limb: loss that the parties knew, when making the contract, was likely to result from breach because special circumstances were communicated may be recoverable.",
+        "Special losses are not automatically recoverable merely because they actually occurred; the relevant circumstances must have been within the parties' contemplation when contracting.",
+        "The claimant must still prove causation, amount and reasonable mitigation."
+      ],
+      "explanation": [
+        "State the breach and the claimed loss.",
+        "Ask whether the loss would ordinarily follow from that kind of breach.",
+        "If not ordinary, ask whether special circumstances were communicated at contract formation.",
+        "Conclude whether the loss is too remote under Section 73."
+      ],
+      "cases": [
+        [
+          "Hadley v Baxendale (1854)",
+          "A mill's crankshaft was delayed in transit; lost profits were not recoverable because the carrier had not been informed that the mill had no spare shaft and would remain idle."
+        ],
+        [
+          "Murlidhar Chiranjilal v Harishchandra Dwarkadas (1962)",
+          "Supreme Court applied Section 73 and the Hadley principles in assessing contractual damages."
+        ],
+        [
+          "Karsandas H. Thacker v Saran Engineering Co. Ltd. (1965)",
+          "Discussed remoteness and the need for loss to fall within the principles governing contractual damages."
+        ]
+      ],
+      "illustration": "If a carrier delays ordinary goods, the market-price difference may be foreseeable. If the buyer loses a highly profitable special contract because the carrier did not know of it, those special profits may be too remote.",
+      "exam": "Explain the rule in Hadley v Baxendale and its application under Section 73 of the Indian Contract Act.",
+      "revision": [
+        "Two limbs: natural loss; special loss communicated at formation.",
+        "No recovery for remote/indirect loss.",
+        "Section 73 applies the rule in Indian law.",
+        "Hadley: special mill circumstances not communicated."
+      ],
+      "ml": "Hadley v Baxendale പ്രകാരം സാധാരണമായി സംഭവിക്കുന്ന നഷ്ടവും contract ചെയ്യുമ്പോൾ പ്രത്യേക സാഹചര്യങ്ങൾ അറിയിച്ചതിനാൽ parties പ്രതീക്ഷിക്കാവുന്ന നഷ്ടവും recover ചെയ്യാം. അറിയിക്കാത്ത പ്രത്യേക നഷ്ടം remote ആകാം.",
+      "priorityDepth": "A+ — Learn the facts, two limbs, application under Section 73 and a short problem illustration."
+    },
+    "mveyo1rh040nv": {
+      "summary": "Specific performance compels a party to perform the contractual obligation itself. Injunctions restrain or require conduct. These remedies are principally governed by the Specific Relief Act, 1963.",
+      "sections": [
+        "Specific Relief Act, 1963, as amended in 2018: Section 10 on specific performance; Sections 11–14 on contracts enforceable/not specifically enforceable; Sections 16 and 20 on bars and substituted performance; Sections 36–42 on injunctions.",
+        "Indian Contract Act Sections 73–75: damages and compensation remain relevant where specific relief is unavailable or in addition as permitted."
+      ],
+      "law": [
+        "Specific performance is a discretionary/statutory equitable remedy requiring the claimant to satisfy the Act and the court's requirements; after the 2018 amendment, Section 10 states that specific performance shall be enforced subject to Sections 11(2), 14 and 16.",
+        "Personal bars under Section 16 include the claimant's own non-performance, inability to perform essential terms and other statutory disqualifications.",
+        "Section 14 lists contracts not specifically enforceable, including contracts where substituted performance has been obtained, continuous duties the court cannot supervise, contracts dependent on personal qualifications and determinable contracts.",
+        "Section 20 provides for substituted performance after the required notice; once obtained, specific performance cannot also be claimed in the manner barred by the section, though compensation may remain available.",
+        "Temporary, perpetual and mandatory injunctions are addressed under the Specific Relief Act. Injunction is not granted to circumvent statutory bars on specific performance."
+      ],
+      "explanation": [
+        "Identify the exact promise sought to be enforced.",
+        "Check whether the contract is specifically enforceable under the current Specific Relief Act.",
+        "Check claimant's readiness/willingness and personal bars under Section 16.",
+        "Check exclusions under Section 14 and substituted performance under Section 20.",
+        "If specific performance is unavailable, assess damages under Sections 73–75 and injunction provisions where appropriate."
+      ],
+      "cases": [
+        [
+          "K.S. Vidyanadam v Vairavan (1997)",
+          "Discussed delay, conduct and readiness/willingness in a specific performance suit under the law then applicable; read in light of the 2018 amendments."
+        ],
+        [
+          "N.P. Thirugnanam v Dr. R. Jagan Mohan Rao (1995)",
+          "Explained the requirement that a claimant seeking specific performance must aver and prove readiness and willingness."
+        ],
+        [
+          "Indian Oil Corporation Ltd. v Amritsar Gas Service (1991)",
+          "A determinable agency contract was not specifically enforceable; damages were the appropriate remedy."
+        ]
+      ],
+      "illustration": "A agrees to sell a unique parcel of land to B and then refuses to complete the sale. B may seek specific performance if statutory requirements are met. A contract for personal singing services ordinarily cannot be specifically enforced because it depends on personal qualifications and supervision.",
+      "exam": "Explain specific performance and injunctions as remedies for breach of contract with reference to the Specific Relief Act, 1963, as amended in 2018.",
+      "revision": [
+        "Specific performance = court compels performance.",
+        "Specific Relief Act, 1963 — Section 10 (as amended).",
+        "Section 16: claimant's readiness/willingness and personal bars.",
+        "Section 14: contracts not specifically enforceable.",
+        "Section 20: substituted performance.",
+        "Injunctions: Sections 36–42."
+      ],
+      "ml": "Specific performance എന്നത് contract-ൽ വാഗ്ദാനം ചെയ്ത കാര്യം തന്നെ നിർവഹിക്കാൻ court നിർദ്ദേശിക്കുന്ന remedy ആണ്. Injunction ഒരു പ്രവൃത്തി ചെയ്യുന്നത് തടയുകയോ നിർബന്ധിക്കുകയോ ചെയ്യുന്നു. നിലവിലെ Specific Relief Act, 2018 amendment ഉൾപ്പെടുത്തി പഠിക്കണം.",
+      "priorityDepth": "A+ — Study the current amended Specific Relief Act, statutory bars, readiness/willingness and case law."
+    },
+    "mveyo1rhi4f9c": {
+      "summary": "Quasi-contracts are obligations imposed by law to prevent unjust enrichment even though no actual agreement exists between the parties.",
+      "sections": [
+        "Sections 68–72, Indian Contract Act, 1872: certain relations resembling those created by contract.",
+        "Section 68: necessaries supplied to a person incapable of contracting.",
+        "Section 69: reimbursement of a person interested who pays money another is bound by law to pay.",
+        "Section 70: non-gratuitous act enjoyed by another.",
+        "Section 71: finder of goods.",
+        "Section 72: money paid or goods delivered by mistake or coercion."
+      ],
+      "law": [
+        "Quasi-contract is not a real contract based on offer and acceptance; the obligation is created by law.",
+        "Section 68 allows reimbursement from the property of a person incapable of contracting for necessaries suited to their condition in life.",
+        "Section 69 applies where a person interested in payment pays money another is bound by law to pay.",
+        "Section 70 requires a lawful act or delivery, intention not to act gratuitously, and enjoyment of the benefit by the other person.",
+        "Section 71 treats a finder of goods as subject to the responsibilities of a bailee.",
+        "Section 72 requires repayment or return of money or goods delivered by mistake or under coercion.",
+        "The underlying principle is prevention of unjust enrichment; the claimant must satisfy the elements of the relevant statutory section."
+      ],
+      "explanation": [
+        "There is no need to prove a consensual contract; identify the statutory relationship.",
+        "Identify the benefit received by the defendant and the section that applies.",
+        "For Section 70, prove lawful act/delivery, non-gratuitous intention and actual enjoyment of benefit.",
+        "State the appropriate restitutionary remedy."
+      ],
+      "cases": [
+        [
+          "State of West Bengal v B.K. Mondal & Sons (1962)",
+          "Supreme Court explained Section 70: lawful work done, intention not to act gratuitously and benefit enjoyed by government may create an obligation to compensate."
+        ],
+        [
+          "Mulamchand v State of Madhya Pradesh (1968)",
+          "Discussed Section 70 and the limits of restitution where a government contract was not executed in the required constitutional form."
+        ],
+        [
+          "Sales Tax Officer v Kanhaiya Lal Mukundlal Saraf (1959)",
+          "Supreme Court held that money paid under a mistake of law could be recovered under Section 72."
+        ]
+      ],
+      "illustration": "A mistakenly pays a tax that was not legally due. Section 72 may allow recovery. If a contractor lawfully constructs a facility for a government department, not intending it as a gift, and the department knowingly enjoys the benefit, Section 70 may require compensation if its conditions are met.",
+      "exam": "Explain quasi-contractual obligations under Sections 68–72. Discuss Section 70 with leading cases.",
+      "revision": [
+        "Quasi-contract = obligation imposed by law, not agreement.",
+        "68 necessaries; 69 interested payer; 70 non-gratuitous benefit; 71 finder; 72 mistake/coercion.",
+        "B.K. Mondal: three elements under Section 70.",
+        "Kanhaiya Lal: Section 72 recovery for mistake of law."
+      ],
+      "ml": "Quasi-contract യഥാർത്ഥ agreement അല്ല. മറ്റൊരാൾ അന്യായമായി benefit നിലനിർത്തുന്നത് തടയാൻ നിയമം തന്നെ obligation സൃഷ്ടിക്കുന്നു. Sections 68–72 ആണ് പ്രധാനപ്പെട്ടത്.",
+      "priorityDepth": "A+ — Prepare section-by-section coverage, Section 70 ingredients and restitution case law."
+    },
+    "mveyo1rhhmy6a": {
+      "summary": "Electronic contracts are contracts formed through electronic communications. Section 10A of the Information Technology Act, 2000 prevents a contract from being denied enforceability merely because proposal and acceptance were expressed electronically.",
+      "sections": [
+        "Information Technology Act, 2000, Section 10A: validity of contracts formed through electronic means.",
+        "IT Act Sections 3 and 3A: authentication through digital/electronic signatures as provided by the Act.",
+        "Indian Contract Act Sections 2–10: ordinary rules of proposal, acceptance, consideration, capacity and free consent continue to apply."
+      ],
+      "law": [
+        "An e-contract must satisfy the ordinary requirements of a valid contract; electronic form does not dispense with offer, acceptance, lawful consideration, capacity or free consent.",
+        "Click-wrap agreements involve active assent, such as clicking an “I agree” box after terms are presented.",
+        "Browse-wrap agreements attempt to bind users through terms linked on a website; enforceability depends on adequate notice and conduct showing assent.",
+        "Electronic records and signatures are recognised subject to the IT Act and applicable rules; distinguish a digital signature from a general electronic signature.",
+        "For electronic communications, determine when the message was dispatched and received under the IT Act's rules on attribution, acknowledgement and time/place of dispatch and receipt, alongside contract principles.",
+        "Keep the law of formation separate from consumer protection, data protection, intermediary rules and evidentiary admissibility."
+      ],
+      "explanation": [
+        "Identify the platform, electronic record and parties.",
+        "Locate the offer/terms and determine whether they were adequately presented.",
+        "Identify the user's affirmative acceptance or conduct amounting to acceptance.",
+        "Check authentication, attribution, time and receipt of the electronic record.",
+        "Apply the ordinary Section 10 validity requirements and Section 10A IT Act."
+      ],
+      "cases": [
+        [
+          "Trimex International FZE Ltd. v Vedanta Aluminium Ltd. (2010)",
+          "Supreme Court recognised that a concluded contract may arise through exchange of emails where the essential terms and intention to be bound are established."
+        ],
+        [
+          "P.R. Transport Agency v Union of India (2006)",
+          "Considered electronic communication and jurisdiction in the context of an email acceptance/tender."
+        ],
+        [
+          "Shakti Bhog Foods Ltd. v Kola Shipping Ltd. (2009)",
+          "Discussed formation of contracts through correspondence and the need to assess the parties' communications as a whole."
+        ]
+      ],
+      "illustration": "A supplier emails a definite quotation and the buyer replies by email accepting all material terms. If the correspondence shows consensus and intention to be bound, the contract is not invalid merely because the communications were electronic.",
+      "exam": "Explain the validity and formation of e-contracts under Section 10A of the IT Act, 2000. Discuss electronic offer and acceptance with cases.",
+      "revision": [
+        "IT Act Section 10A: electronic form alone does not invalidate contract.",
+        "Indian Contract Act essentials still apply.",
+        "Click-wrap: affirmative assent; browse-wrap: notice and assent issue.",
+        "Trimex: contract may be concluded by email.",
+        "Check authentication and electronic-record rules."
+      ],
+      "ml": "Electronic contract എന്നത് email, website, app തുടങ്ങിയ electronic medium വഴി രൂപപ്പെടുന്ന contract ആണ്. IT Act Section 10A പ്രകാരം electronic form മാത്രമെന്ന കാരണത്താൽ contract unenforceable ആകില്ല. എന്നാൽ Indian Contract Act-ലെ സാധാരണ validity requirements എല്ലാം പാലിക്കണം.",
+      "priorityDepth": "A+ — Study the statutory framework, electronic acceptance, authentication and modern case illustrations."
+    }
   }
 }

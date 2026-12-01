@@ -25,7 +25,8 @@ const topicNotes = {...(topicNotesData.notes as Record<string,any>),...(topicNot
 const topicMnemonics = (topicMnemonicsData as {topics:Record<string,{key:string;expansion:string;cue:string;examTip:string;visual?:string;visualCaption?:string;memoryTrick?:string}>}).topics;
 type TopicProgress = "Not started" | "Studying" | "Learned" | "Revised";
 const progressOptions:TopicProgress[]=["Not started","Studying","Learned","Revised"];
-type TopicQuizQuestion={question:string;options:string[];correctIndex:number;explanation:string};\nfunction buildTopicQuiz(topicId:string):TopicQuizQuestion[]{
+type TopicQuizQuestion={question:string;options:string[];correctIndex:number;explanation:string};
+function buildTopicQuiz(topicId:string):TopicQuizQuestion[]{
  const topic=allPriorityTopics.find(t=>t.id===topicId);const note=topicNotes[topicId];if(!topic||!note)return [];
  const clean=(value:string)=>value.replace(/\\s+/g," ").trim().replace(/^[-•\\d.)\\s]+/,"").slice(0,260);
  const own=[...(note.sections||[]),...(note.law||[]),...(note.explanation||[]),...(note.revision||[]),...(note.cases||[]).map((c:[string,string,string?])=>c[1]),note.summary||"",note.exam||""] .map(clean).filter(x=>x.length>35);

@@ -112,3 +112,9 @@ footer{font-size:10px;color:#65717c}
 .topic-modal ol li{padding:3px 0 5px}
 .study-illustration{font-size:14px;line-height:1.8;color:#40505d;background:#f6f8fa;border:1px solid #e4e9ed;border-radius:8px;padding:14px 16px}
 @media(max-width:700px){.priority-depth,.study-illustration{font-size:13px;line-height:1.75}}
+
+
+/* Essay answers and case-law explanations */
+.study-essay{font-size:15px;line-height:1.95;color:#344252;white-space:pre-line;text-align:justify}
+.case-principle{font-weight:600;color:#394858;line-height:1.7;margin:7px 0}
+.case-explanation{font-size:14px;line-height:1.85;color:#4c5968;background:#f7f8fa;border-left:3px solid #9a4055;padding:10px 13px;border-radius:4px;margin:8px 0 13px}

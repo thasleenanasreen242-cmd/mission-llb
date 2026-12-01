@@ -451,6 +451,319 @@
       ],
       "exam": "Describe the three-tier consumer redressal mechanism, complaint procedure and remedies under the 2019 Act.",
       "ml": "District, State, National Consumer Commissions എന്ന മൂന്ന് തലങ്ങളിലൂടെയാണ് consumer dispute പരിഹരിക്കുന്നത്. നിലവിലെ pecuniary limits പ്രത്യേകം പരിശോധിക്കുക."
+    },
+    "mveyo1rho4q4s": {
+      "summary": "Article 12 defines “State” for the purpose of Part III. It identifies the bodies against which Fundamental Rights can ordinarily be enforced and includes government, legislatures, local authorities and other authorities within India or under the control of the Government of India.",
+      "sections": [
+        "Article 12: definition of State for Part III.",
+        "Article 13: laws inconsistent with Fundamental Rights; read with Article 12 when assessing State action.",
+        "Articles 32 and 226: constitutional remedies for enforcement of Fundamental Rights and other legal rights, respectively."
+      ],
+      "law": [
+        "The definition has four broad limbs: (1) Government and Parliament of India; (2) Government and Legislature of each State; (3) local authorities; and (4) other authorities within the territory of India or under the control of the Government of India.",
+        "Government departments and legislatures plainly fall within Article 12. Local authorities include bodies such as municipalities and other local self-government institutions exercising public functions under law.",
+        "The expression “other authorities” is not exhaustively defined. Courts examine the body’s origin, financial support, functional character, governmental control and whether it performs public functions of governmental importance.",
+        "The instrumentality or agency test is a cumulative and practical assessment, not a mechanical checklist. No single factor is always decisive; the overall relationship with government matters.",
+        "Deep and pervasive control is relevant, but ordinary regulatory control over a private business is not by itself enough to make it “State”.",
+        "A body may be subject to public-law review under Article 226 for performance of a public duty even if it does not strictly qualify as State under Article 12. Do not treat the two tests as identical.",
+        "The classification matters because Part III rights are generally enforceable against the State; certain rights, such as Articles 15(2), 17, 23 and 24, also have horizontal or non-State application in specified ways."
+      ],
+      "explanation": [
+        "Identify the respondent body and its legal form: department, statutory corporation, government company, society, private entity or other institution.",
+        "Check whether it is expressly covered as government, legislature or local authority.",
+        "If relying on “other authority”, apply the instrumentality/agency factors: who created it, who owns or finances it, extent of control, public functions, monopoly or governmental character and whether it is effectively an agency of government.",
+        "Distinguish mere regulation from deep and pervasive control.",
+        "Conclude whether Article 12 applies. If not, separately consider whether Article 226 can reach the body because it performs a public duty."
+      ],
+      "cases": [
+        [
+          "Rajasthan State Electricity Board v Mohan Lal (1967)",
+          "The Supreme Court gave a broad meaning to “other authorities” and held that a statutory electricity board exercising statutory powers could fall within Article 12."
+        ],
+        [
+          "Sukhdev Singh v Bhagatram (1975)",
+          "LIC, ONGC and IFC were treated as authorities under Article 12; the judgment highlighted public functions, statutory origin and governmental character."
+        ],
+        [
+          "R.D. Shetty v International Airport Authority of India (1979)",
+          "The Court developed indicators for identifying a government instrumentality, including financial, functional and administrative domination by government."
+        ],
+        [
+          "Ajay Hasia v Khalid Mujib Sehravardi (1981)",
+          "A society registered under the Societies Registration Act was held capable of being State; the Court listed practical tests for determining whether a body is an instrumentality or agency of government."
+        ],
+        [
+          "Pradeep Kumar Biswas v Indian Institute of Chemical Biology (2002)",
+          "The seven-judge Bench clarified that the Ajay Hasia factors are not rigid or conclusive individually; the question is whether, on cumulative facts, the body is financially, functionally and administratively dominated by or under the control of government."
+        ],
+        [
+          "Zee Telefilms Ltd. v Union of India (2005)",
+          "BCCI was held not to be State under Article 12 on the facts, despite its significant public role; the Court separately recognised that public duties may raise Article 226 questions."
+        ]
+      ],
+      "illustration": "A statutory corporation is substantially funded by government, managed by government-appointed directors, subject to close administrative control and performs an important public service. These facts support treating it as an instrumentality of the State. A private company merely licensed and regulated by government is not automatically State.",
+      "exam": "15 marks: Explain the meaning and scope of “State” under Article 12. Discuss the tests laid down by the Supreme Court for determining whether a body is an instrumentality or agency of the State, with leading cases.",
+      "revision": [
+        "Article 12 applies to Part III.",
+        "Government + legislatures + local authorities + other authorities.",
+        "Rajasthan Electricity Board: broad interpretation.",
+        "R.D. Shetty and Ajay Hasia: instrumentality indicators.",
+        "Pradeep Kumar Biswas: cumulative test; deep and pervasive domination/control.",
+        "Zee Telefilms: BCCI not State on facts; distinguish Article 226 public duty."
+      ],
+      "ml": "Article 12 Part III-യിലെ Fundamental Rights നടപ്പാക്കുമ്പോൾ ആരെയാണ് “State” എന്ന് കണക്കാക്കേണ്ടതെന്ന് പറയുന്നു. Government, Parliament, State Legislatures, local authorities എന്നിവ വ്യക്തമായി ഉൾപ്പെടുന്നു. “Other authorities” ആണോ എന്ന് തീരുമാനിക്കാൻ സർക്കാർ രൂപീകരണം, ധനസഹായം, നിയന്ത്രണം, പ്രവർത്തനത്തിന്റെ പൊതുസ്വഭാവം എന്നിവ ഒരുമിച്ച് പരിശോധിക്കുന്നു. Ajay Hasia-യിലെ ഘടകങ്ങൾ ഒരു കർശന checklist അല്ല; Pradeep Kumar Biswas പ്രകാരം cumulative assessment ആണ്.",
+      "priorityDepth": "A+ — Full essay preparation: definition, instrumentality tests, six leading judgments, Article 226 distinction and a problem application."
+    },
+    "mveyo1rh1lvim": {
+      "summary": "Article 13 gives constitutional supremacy to Fundamental Rights by declaring inconsistent laws void to the extent of inconsistency and prohibiting the State from making laws that take away or abridge Part III rights.",
+      "sections": [
+        "Article 13(1): pre-Constitution laws inconsistent with Part III are void to the extent of inconsistency.",
+        "Article 13(2): the State shall not make a law taking away or abridging Part III rights; a contravening law is void to the extent of contravention.",
+        "Article 13(3): “law” includes ordinances, orders, bye-laws, rules, regulations, notifications, customs and usages having the force of law.",
+        "Article 13(4): Article 13 does not apply to constitutional amendments made under Article 368; read with the basic-structure doctrine."
+      ],
+      "law": [
+        "Article 13(1) deals with laws that existed before the Constitution came into force. They do not disappear entirely; they become inoperative to the extent they conflict with Fundamental Rights.",
+        "Article 13(2) controls post-Constitution State law-making. A law that takes away or abridges a Fundamental Right is void to the extent of the contravention.",
+        "The doctrine of severability asks whether the unconstitutional portion can be separated from the valid portion. If separable, the valid remainder may survive; if inseparable, the whole provision or law may fail.",
+        "The doctrine of eclipse is commonly applied to pre-Constitution laws inconsistent with Fundamental Rights. Such a law is overshadowed or unenforceable to the extent of inconsistency and may become enforceable if the constitutional obstacle is removed, subject to the nature of the right and later developments.",
+        "Article 13(3) gives “law” a wide meaning and includes subordinate legislation and customs/usages having the force of law. Executive action without force of law is not automatically “law” for Article 13, though it may independently violate Fundamental Rights.",
+        "The power to amend the Constitution under Article 368 is not an ordinary legislative power. After Kesavananda Bharati, a constitutional amendment may not destroy or damage the basic structure.",
+        "Article 13(4), inserted by the 24th Amendment, excludes constitutional amendments from Article 13; it does not make Parliament's amending power unlimited because the basic-structure limitation operates independently."
+      ],
+      "explanation": [
+        "Identify whether the challenged measure is pre-Constitution or post-Constitution.",
+        "Check whether it is “law” within Article 13(3), or a constitutional amendment under Article 368.",
+        "Identify the precise Fundamental Right and the nature of the inconsistency.",
+        "Consider severability: can the invalid part be separated from the valid remainder?",
+        "For a pre-Constitution law, consider eclipse; for a constitutional amendment, apply the basic-structure doctrine rather than treating it as an ordinary law under Article 13."
+      ],
+      "cases": [
+        [
+          "Keshavan Madhava Menon v State of Bombay (1951)",
+          "The Supreme Court explained the prospective operation of Article 13(1): pre-Constitution laws inconsistent with Fundamental Rights are rendered unenforceable after commencement to the extent of inconsistency."
+        ],
+        [
+          "State of Bombay v F.N. Balsara (1951)",
+          "Illustrates the doctrine of severability: invalid provisions may be separated where the remainder can operate independently."
+        ],
+        [
+          "Bhikaji Narain Dhakras v State of Madhya Pradesh (1955)",
+          "Applied the doctrine of eclipse to a pre-Constitution law; the inconsistency with Fundamental Rights could be removed by a later constitutional amendment."
+        ],
+        [
+          "Golaknath v State of Punjab (1967)",
+          "The majority held that Parliament could not amend Fundamental Rights under the then-understood constitutional position; the decision was later superseded on this point by the 24th Amendment and Kesavananda Bharati."
+        ],
+        [
+          "Kesavananda Bharati v State of Kerala (1973)",
+          "Held that Parliament may amend any part of the Constitution, including Fundamental Rights, but cannot alter or destroy the Constitution's basic structure."
+        ],
+        [
+          "Minerva Mills v Union of India (1980)",
+          "Reaffirmed limited amending power and held that judicial review and the balance between Fundamental Rights and Directive Principles form part of the basic structure."
+        ]
+      ],
+      "illustration": "A pre-1950 law restricts a Fundamental Right. Under Article 13(1), it is inoperative to the extent of inconsistency after the Constitution commences. If a post-1950 statute contains one unconstitutional clause that can be separated, the court may invalidate only that clause. A constitutional amendment is tested against the basic-structure limitation.",
+      "exam": "15 marks: Explain Article 13 and discuss the doctrines of eclipse, severability and basic structure with leading cases. Also distinguish pre-Constitution and post-Constitution laws.",
+      "revision": [
+        "13(1): pre-Constitution law; void to extent of inconsistency.",
+        "13(2): post-Constitution State law cannot abridge Part III.",
+        "13(3): broad meaning of law.",
+        "Severability: separate invalid part if workable.",
+        "Eclipse: pre-Constitution law overshadowed.",
+        "Kesavananda: basic structure limits Article 368 amendment power."
+      ],
+      "ml": "Article 13 Fundamental Rights-ന് വിരുദ്ധമായ നിയമങ്ങളുടെ ഫലമാണ് വ്യക്തമാക്കുന്നത്. പഴയ നിയമം Article 13(1) പ്രകാരം inconsistency ഉള്ള ഭാഗത്ത് മാത്രം അസാധുവാകും. പുതിയ നിയമം Article 13(2) പ്രകാരം Fundamental Rights കുറയ്ക്കാൻ പാടില്ല. Severability-ൽ തെറ്റായ ഭാഗം വേർതിരിക്കാനാകുമെങ്കിൽ ബാക്കി നിയമം നിലനിൽക്കും. Constitutional amendment-ന് basic structure doctrine ബാധകമാണ്.",
+      "priorityDepth": "A+ — Master Article 13 clauses, pre/post-Constitution distinction, eclipse, severability and basic-structure case law."
+    },
+    "mveyo1rhqbjw1": {
+      "summary": "Article 14 guarantees equality before the law and equal protection of the laws to every person within India. It prohibits arbitrary State action but permits reasonable classification when the constitutional test is satisfied.",
+      "sections": [
+        "Article 14: equality before law and equal protection of laws.",
+        "Article 15: specific prohibition of discrimination on listed grounds.",
+        "Article 16: equality of opportunity in public employment.",
+        "Article 21: read with Article 14 in the doctrine of fairness and non-arbitrariness."
+      ],
+      "law": [
+        "Equality before law is a negative concept associated with the absence of special privilege and equal subjection to ordinary law. Equal protection of laws is a positive concept requiring like cases to be treated alike.",
+        "Article 14 applies to every person, not only citizens. The guarantee is against the State and does not require identical treatment of people in materially different situations.",
+        "The traditional reasonable-classification test has two requirements: (1) intelligible differentia distinguishing persons or things grouped together from those left out; and (2) rational nexus between that differentia and the object sought to be achieved by the law.",
+        "The classification need not be mathematically exact. It must, however, be based on a real and relevant distinction and not be arbitrary or hostile.",
+        "Modern Article 14 doctrine also prohibits arbitrariness in State action. A State decision may violate Article 14 even if no formal class has been created, where the action is capricious, irrational or without a fair basis.",
+        "Article 14 permits affirmative measures and protective classification where constitutionally justified; equality does not always mean identical treatment.",
+        "Article 14 is often read with Articles 15, 16 and 21. In service, reservation and administrative-law cases, identify the particular constitutional provision as well as Article 14."
+      ],
+      "explanation": [
+        "Identify the State action or law challenged and the person affected.",
+        "If classification is involved, state the intelligible differentia and the object of the law.",
+        "Explain the rational connection between the differentia and object; do not merely repeat that the classification is reasonable.",
+        "If no classification is involved, assess whether the State action is arbitrary, irrational or unfair.",
+        "Conclude whether Article 14 is violated, keeping any special constitutional provisions in view."
+      ],
+      "cases": [
+        [
+          "State of West Bengal v Anwar Ali Sarkar (1952)",
+          "The Supreme Court invalidated an arbitrary procedure for selecting cases for special trial and developed the reasonable-classification approach."
+        ],
+        [
+          "Budhan Choudhry v State of Bihar (1955)",
+          "Clearly stated the two-part test of intelligible differentia and rational nexus."
+        ],
+        [
+          "Ram Krishna Dalmia v Justice S.R. Tendolkar (1958)",
+          "Set out principles governing the presumption of constitutionality and the assessment of reasonable classification."
+        ],
+        [
+          "E.P. Royappa v State of Tamil Nadu (1974)",
+          "Expanded Article 14 beyond narrow classification and stated that arbitrariness is antithetical to equality."
+        ],
+        [
+          "Maneka Gandhi v Union of India (1978)",
+          "Read Articles 14, 19 and 21 together and required fair, just and reasonable procedure; arbitrary procedure may violate Article 14."
+        ],
+        [
+          "Shayara Bano v Union of India (2017)",
+          "A majority invalidated instant triple talaq through separate opinions, including the application of manifest arbitrariness to legislation; use the precise opinions and ratio carefully."
+        ]
+      ],
+      "illustration": "A statute gives a benefit to all small farmers below a defined landholding threshold to address their limited resources. The classification may be valid if the threshold is intelligible and connected to the law's objective. If an authority selects applicants for a benefit without criteria or consistent reasons, the decision may be arbitrary under Article 14.",
+      "exam": "15 marks: Explain the right to equality under Article 14. Discuss reasonable classification and the doctrine of non-arbitrariness with leading cases.",
+      "revision": [
+        "Applies to every person.",
+        "Equality before law + equal protection of laws.",
+        "Two tests: intelligible differentia + rational nexus.",
+        "E.P. Royappa: arbitrariness violates equality.",
+        "Maneka Gandhi: Articles 14, 19 and 21 interconnected.",
+        "Reasonable classification is permitted; hostile discrimination is not."
+      ],
+      "ml": "Article 14 എല്ലാവർക്കും equality before law, equal protection of laws ഉറപ്പാക്കുന്നു. Classification അനുവദനീയമാണ്, പക്ഷേ രണ്ട് tests വേണം: intelligible differentia, അതിന് നിയമത്തിന്റെ ലക്ഷ്യവുമായി rational nexus. E.P. Royappa പ്രകാരം arbitrariness equality-യുടെ വിരുദ്ധമാണ്.",
+      "priorityDepth": "A+ — Prepare a full essay with the two classification tests, arbitrariness doctrine and leading cases."
+    },
+    "mveyo1rhlg244": {
+      "summary": "Article 15 prohibits the State from discriminating against citizens only on the grounds of religion, race, caste, sex, place of birth or any of them. It also contains specific protections and enabling provisions for affirmative action.",
+      "sections": [
+        "Article 15(1): State shall not discriminate against any citizen only on the listed grounds.",
+        "Article 15(2): prohibits specified forms of discrimination in access to shops, public restaurants, hotels, places of public entertainment, wells, tanks, roads and public resorts.",
+        "Article 15(3): special provisions for women and children.",
+        "Article 15(4): special provisions for advancement of socially and educationally backward classes and SCs/STs.",
+        "Article 15(5): special provisions for admission to educational institutions, including private aided or unaided institutions, except minority institutions under Article 30(1).",
+        "Article 15(6): special provisions for economically weaker sections, including admission-related reservation subject to constitutional limits."
+      ],
+      "law": [
+        "Article 15(1) is directed at State discrimination and uses the word “only”; a measure based solely on a listed ground is prohibited. Read the provision with its clauses permitting constitutionally authorised special measures.",
+        "Article 15(2) has a horizontal dimension: it protects citizens against specified discrimination in access to public places and facilities, including by private persons within its scope.",
+        "Article 15(3) permits special provisions for women and children. Protective and enabling measures must be assessed by their purpose and constitutional context.",
+        "Article 15(4) was inserted by the First Amendment following the early reservation litigation and enables advancement measures for socially and educationally backward classes and SCs/STs.",
+        "Article 15(5) permits specified admission-related special provisions in educational institutions, including private institutions, but excludes minority educational institutions protected by Article 30(1).",
+        "Article 15(6), inserted by the 103rd Amendment, enables special provisions for economically weaker sections, including reservation up to the constitutional ceiling specified in the clause, in addition to existing reservations.",
+        "Article 15 should be distinguished from Article 16: Article 15 is broader and concerns discrimination generally; Article 16 specifically concerns public employment."
+      ],
+      "explanation": [
+        "Identify the State or private conduct and the citizen affected.",
+        "Identify the ground of discrimination and ask whether it is one of the grounds listed in Article 15.",
+        "For Article 15(2), check whether the conduct concerns one of the specified public places or facilities.",
+        "Check whether the measure is authorised by clauses (3), (4), (5) or (6).",
+        "Distinguish a protective/affirmative measure from prohibited discrimination and state the relevant clause."
+      ],
+      "cases": [
+        [
+          "State of Madras v Champakam Dorairajan (1951)",
+          "The Supreme Court invalidated communal allocation of seats in educational institutions under the then constitutional text; the decision led to the First Amendment and insertion of Article 15(4)."
+        ],
+        [
+          "M.R. Balaji v State of Mysore (1963)",
+          "Considered the scope of backward-class reservation under Article 15(4) and held that caste alone could not be the sole test of backwardness; its observations on percentage limits must be read with later cases."
+        ],
+        [
+          "Indra Sawhney v Union of India (1992)",
+          "Primarily concerned Article 16(4), but is important for backward-class identification, creamy layer and reservation principles that inform the wider equality framework."
+        ],
+        [
+          "Ashoka Kumar Thakur v Union of India (2008)",
+          "Upheld the central educational reservation framework under Article 15(5) while addressing constitutional limits and creamy-layer exclusion for OBC reservation."
+        ],
+        [
+          "Janhit Abhiyan v Union of India (2022)",
+          "The Supreme Court by majority upheld the 103rd Amendment introducing EWS reservation under Articles 15(6) and 16(6)."
+        ]
+      ],
+      "illustration": "A public college provides a constitutionally authorised reservation for a socially and educationally backward class under Article 15(4) or 15(5). The measure is not automatically prohibited discrimination; it must fit the enabling clause and applicable constitutional limits.",
+      "exam": "15 marks: Explain the prohibition of discrimination under Article 15 and discuss the constitutional provisions relating to special measures and reservations, with cases.",
+      "revision": [
+        "15(1): no State discrimination only on listed grounds.",
+        "15(2): access to specified public places; horizontal protection.",
+        "15(3): women and children.",
+        "15(4): SEBCs and SC/ST advancement.",
+        "15(5): educational admissions; minority institution exception.",
+        "15(6): EWS; 103rd Amendment; Janhit Abhiyan."
+      ],
+      "ml": "Article 15 religion, race, caste, sex, place of birth എന്നീ grounds മാത്രം അടിസ്ഥാനമാക്കി State discrimination ചെയ്യുന്നത് വിലക്കുന്നു. എന്നാൽ women and children, backward classes, SC/ST, EWS എന്നിവർക്കായി clauses (3) മുതൽ (6) വരെ special provisions അനുവദിക്കുന്നു. Article 15(2) ചില public places-ലുള്ള discrimination-നെതിരെയും സംരക്ഷണം നൽകുന്നു.",
+      "priorityDepth": "A+ — Study each clause separately, the First and 103rd Amendments, horizontal protection and leading reservation cases."
+    },
+    "mveyo1rhsvelv": {
+      "summary": "Article 16 guarantees equality of opportunity to all citizens in matters relating to employment or appointment to an office under the State. It prohibits specified discrimination while permitting constitutionally authorised reservation and related measures.",
+      "sections": [
+        "Article 16(1): equality of opportunity in public employment.",
+        "Article 16(2): prohibition of discrimination on grounds only of religion, race, caste, sex, descent, place of birth, residence or any of them.",
+        "Article 16(3): Parliament may prescribe residence requirements for certain classes of public employment.",
+        "Article 16(4): reservation for a backward class of citizens not adequately represented in State services.",
+        "Article 16(4A): reservation in promotion for SCs and STs subject to constitutional requirements.",
+        "Article 16(4B): carry-forward of unfilled reserved vacancies in the manner specified.",
+        "Article 16(5): exception relating to offices connected with religious or denominational institutions.",
+        "Article 16(6): reservation for economically weaker sections."
+      ],
+      "law": [
+        "Article 16 applies to employment or appointment under the State, not every private employment relationship.",
+        "Article 16(1) guarantees equality of opportunity; it does not require identical treatment where relevant and constitutionally permissible distinctions exist.",
+        "Article 16(2) lists prohibited grounds and includes residence, which is not listed in Article 15(1).",
+        "Article 16(4) is an enabling provision, not an automatic right to demand reservation. The State must assess backwardness and inadequate representation in accordance with constitutional doctrine.",
+        "The creamy-layer principle excludes the socially advanced sections among OBCs from the relevant reservation benefit. The constitutional position for SC/ST promotion reservation involves distinct requirements and must not be conflated with the OBC creamy-layer rule.",
+        "Reservation in promotion under Article 16(4A) is subject to constitutional conditions, including data requirements identified by Supreme Court decisions; the State is not compelled to provide reservation in promotion.",
+        "Article 16(6), introduced by the 103rd Amendment, enables EWS reservation in public employment, subject to the clause and the Supreme Court's decision upholding the amendment.",
+        "Reservation doctrine has evolved through amendments and judgments. Always distinguish Article 16(4), 16(4A), 16(4B) and 16(6)."
+      ],
+      "explanation": [
+        "Establish that the post or employment is under the State.",
+        "Identify whether the claim concerns equal opportunity under clause (1), discrimination under clause (2), or reservation under a specific enabling clause.",
+        "If Article 16(4) is invoked, examine backward class status and inadequate representation in State services.",
+        "For promotion reservation, identify Article 16(4A) and the applicable data/administrative requirements.",
+        "Check the relevant amendment, creamy-layer rule and current precedent before reaching a conclusion."
+      ],
+      "cases": [
+        [
+          "General Manager, Southern Railway v Rangachari (1962)",
+          "An early decision recognising the reach of reservation principles in promotion under the then interpretation of Article 16(4); later constitutional amendments and cases refined the law."
+        ],
+        [
+          "Indra Sawhney v Union of India (1992)",
+          "Upheld OBC reservation under Article 16(4), recognised the creamy-layer exclusion, and generally held that Article 16(4) did not permit reservation in promotion under the then law; the decision led to the 77th Amendment inserting Article 16(4A)."
+        ],
+        [
+          "M. Nagaraj v Union of India (2006)",
+          "Upheld the constitutional amendments enabling reservation in promotion, subject to constitutional limitations and collection of relevant data; later clarified by Jarnail Singh."
+        ],
+        [
+          "Jarnail Singh v Lachhmi Narain Gupta (2018)",
+          "Held that the State need not collect quantifiable data to prove backwardness of SCs/STs for promotion reservation, but the requirement concerning inadequate representation and administrative efficiency remains relevant; applied creamy-layer exclusion in the context considered."
+        ],
+        [
+          "Janhit Abhiyan v Union of India (2022)",
+          "Upheld the 103rd Amendment introducing EWS reservation under Articles 15(6) and 16(6)."
+        ]
+      ],
+      "illustration": "A State proposes reservation in promotion for SC/ST employees. The issue is not answered merely by citing Article 16(4); the relevant enabling provision is Article 16(4A), and the State must comply with the applicable constitutional conditions and precedent.",
+      "exam": "15 marks: Explain equality of opportunity in public employment under Article 16. Discuss reservation under clauses (4), (4A), (4B) and (6) with leading cases.",
+      "revision": [
+        "16(1): equal opportunity in State employment.",
+        "16(2): prohibited grounds include residence.",
+        "16(4): backward class inadequately represented.",
+        "Indra Sawhney: OBC reservation + creamy layer; no promotion reservation under 16(4) then.",
+        "16(4A): SC/ST promotion reservation; Nagaraj and Jarnail Singh.",
+        "16(6): EWS; Janhit Abhiyan."
+      ],
+      "ml": "Article 16 സർക്കാർ ജോലികളിൽ equality of opportunity ഉറപ്പാക്കുന്നു. Clause (4) മതിയായ representation ഇല്ലാത്ത backward class-ുകൾക്ക് reservation അനുവദിക്കുന്നു. Promotion reservation-ന് Article 16(4A) ബാധകം. Indra Sawhney, M. Nagaraj, Jarnail Singh എന്നീ കേസുകൾ പ്രധാനമാണ്.",
+      "priorityDepth": "A+ — Prepare clause-wise analysis, reservation framework, constitutional amendments and the Indra Sawhney–Nagaraj–Jarnail Singh line of cases."
     }
   },
   "contracts": {

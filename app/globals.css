@@ -187,3 +187,11 @@ footer{font-size:10px;color:#65717c}
 .reader-word-clickable:hover{background:#f7e9ed;color:#762e43}
 .reader-word-active{background:#ffe28a;color:#392b08;border-radius:3px;box-shadow:0 0 0 2px #ffe28a;font-weight:700}
 @media(max-width:700px){.reader-live-text{font-size:15px;line-height:1.85;padding:15px;max-height:60vh}.reader-text-section h5{font-size:13px}}
+
+
+/* Keep the shared text-to-speech toolbar visible at the top of the topic reader */
+.reader-panel{position:relative}
+.reader-controls{position:sticky;top:0;z-index:30;display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:12px 14px;margin:0 0 14px;background:rgba(255,250,251,.97);border:1px solid #eadde1;border-radius:10px;box-shadow:0 5px 16px rgba(50,25,35,.09);backdrop-filter:blur(10px)}
+.reader-controls button,.reader-controls select{min-height:38px}
+.reader-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:10px}
+@media(max-width:700px){.reader-controls{top:0;gap:7px;padding:9px;}.reader-controls label{font-size:12px}.reader-controls select{max-width:135px}}

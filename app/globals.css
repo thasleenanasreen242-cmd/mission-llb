@@ -277,3 +277,23 @@ footer{font-size:10px;color:#65717c}
  .stats{gap:5px}.stat{padding:9px 6px}.stat span{font-size:9px}
  .subject-modal h2{font-size:23px}
 }
+
+
+/* Gamified topic missions and XP rewards */
+.game-reward-panel{margin:16px 0 18px;padding:17px 18px;border:1px solid #ead7bd;border-radius:12px;background:linear-gradient(120deg,#fff9ec,#fffdf8);box-shadow:0 5px 18px #76542a0d}
+.game-reward-top{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.game-reward-top>div:first-child{display:flex;flex-direction:column;gap:5px}
+.game-kicker{font-size:9px;letter-spacing:1.5px;font-weight:800;color:#946c32}
+.game-reward-top b{font:700 19px Georgia,serif;color:#3c3540}
+.game-xp{display:flex;align-items:baseline;gap:5px;color:#8c642b}
+.game-xp strong{font:700 25px Georgia,serif}.game-xp span{font-size:10px;font-weight:800;letter-spacing:1px}
+.game-xp-track{height:9px;background:#eee4d3;border-radius:20px;overflow:hidden;margin:13px 0 10px}
+.game-xp-track span{display:block;height:100%;border-radius:20px;background:linear-gradient(90deg,#b88943,#e0bd77);transition:width .25s}
+.game-reward-stats{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:11px;font-weight:700;color:#64543f}
+.game-reward-hint,.game-reward-message{font-size:11px;line-height:1.6;margin:11px 0 0;color:#75664f}
+.game-reward-message{padding:9px 11px;background:#fff;border:1px solid #eeddbd;border-radius:8px;color:#76501e;font-weight:700}
+.mission-locked{opacity:.62}
+.tracked-topic-list .topic-open:disabled{cursor:not-allowed;color:#79818a;text-decoration:none}
+.unlock-requirement{font-size:10px;font-weight:500;color:#9b7440}
+.tracked-topic-list select:disabled{background:#f2f2f2;color:#92999f;cursor:not-allowed}
+@media(max-width:700px){.game-reward-panel{padding:14px}.game-reward-top b{font-size:18px}.game-reward-stats{font-size:10px}.game-reward-hint,.game-reward-message{font-size:11px}}

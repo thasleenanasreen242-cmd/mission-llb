@@ -66,19 +66,36 @@ export default function Home(){
   if(!question){setTutorAnswer("Please type a question first.");return;}
   if(!note){setTutorAnswer("Detailed study material for this topic is still being prepared.");return;}
   const q=question.toLowerCase();
-  const entries:{label:string;text:string}[]=[
-   {label:"Overview",text:note.summary||""},
-   ...(note.sections||[]).map((text:string)=>({label:"Relevant provision",text})),
-   ...(note.law||[]).map((text:string)=>({label:"Legal explanation",text})),
-   ...(note.explanation||[]).map((text:string)=>({label:"Application",text})),
-   ...(note.cases||[]).flatMap(([name,principle,detail]:[string,string,string?])=>[{label:"Case law: "+name,text:principle+" "+(detail||"")}]),
-   ...(note.revision||[]).map((text:string)=>({label:"Revision point",text})),
-   {label:"Exam focus",text:note.exam||""},{label:"Malayalam explanation",text:note.ml||""}
-  ];
-  const terms=q.replace(/[?.,!]/g," ").split(/\s+/).filter((word:string)=>word.length>2&&!["what","when","where","which","who","does","this","that","with","from","about","explain","tell","please","give","can","you","the","and","for"].includes(word));
-  const scored=entries.map(entry=>({...entry,score:terms.reduce((sum:number,term:string)=>sum+((entry.label+" "+entry.text).toLowerCase().includes(term)?1:0),0)})).filter(entry=>entry.score>0).sort((a,b)=>b.score-a.score).slice(0,3);
-  if(scored.length){setTutorAnswer("Question: "+question+"\\n\\n"+scored.map(item=>item.label+": "+item.text).join("\\n\\n")+"\\n\\nBased on the study notes for "+topic.title+".");}
-  else{setTutorAnswer("I couldn't find a direct answer in this topic's prepared notes. Try asking about its definition, essentials, statutory provisions, illustrations or a named case law.");}
+  const caseLines=(note.cases||[]).map(([name,principle,detail]:[string,string,string?])=>"• "+name+" — "+principle+(detail?" "+detail:""));
+  const sectionLines=(note.sections||[]).map((x:string)=>"• "+x);
+  const lawLines=(note.law||[]).map((x:string)=>"• "+x);
+  const explanationLines=(note.explanation||[]).map((x:string)=>"• "+x);
+  const isEssay=/15\\s*[- ]?mark|long answer|essay|what should i write|answer structure/.test(q);
+  const isCase=/case|judgment|judgement|precedent|landmark/.test(q);
+  const isProvision=/section|article|provision|act|statutory/.test(q);
+  const isSimple=/simple|easy|meaning|explain|understand|basics/.test(q);
+  if(isEssay){
+   setTutorAnswer("Eden's 15-mark answer guide — "+topic.title+"\\n\\n1. Introduction\\n"+(note.summary||"Begin by defining the legal concept and introducing its importance.")+"\\n\\n2. Relevant statutory provisions\\n"+(sectionLines.join("\\n")||"Identify and explain the provisions listed in your class materials.")+"\\n\\n3. Main legal principles\\n"+(lawLines.join("\\n")||"Explain the essential principles in a logical sequence.")+"\\n\\n4. Leading case laws\\n"+(caseLines.join("\\n\\n")||"Add relevant authorities taught for this topic.")+"\\n\\n5. Application / illustration\\n"+(note.illustration||"Add a short legal illustration to demonstrate the rule.")+"\\n\\n6. Conclusion\\nConclude by summarising the legal rule and its significance.\\n\\nExam focus: "+(note.exam||"Write a structured answer with provisions and relevant case laws."));
+  }else if(isCase){
+   setTutorAnswer(caseLines.length?"Important case laws for "+topic.title+"\\n\\n"+caseLines.join("\\n\\n"):"No case-law explanations have been added to this topic's notes yet.");
+  }else if(isProvision){
+   setTutorAnswer(sectionLines.length?"Relevant statutory provisions for "+topic.title+"\\n\\n"+sectionLines.join("\\n\\n"):"No statutory provisions have been added to this topic's notes yet.");
+  }else if(isSimple){
+   setTutorAnswer("Let's understand "+topic.title+" in simple words.\\n\\n"+(note.summary||"") +"\\n\\n"+lawLines.slice(0,4).join("\\n\\n")+"\\n\\nExample: "+(note.illustration||"Review the illustration in the full notes."));
+  }else{
+   const entries:{label:string;text:string}[]=[
+    {label:"Overview",text:note.summary||""},
+    ...sectionLines.map((text:string)=>({label:"Relevant provision",text})),
+    ...lawLines.map((text:string)=>({label:"Legal explanation",text})),
+    ...explanationLines.map((text:string)=>({label:"Application",text})),
+    ...caseLines.map((text:string)=>({label:"Case law",text})),
+    ...(note.revision||[]).map((text:string)=>({label:"Revision point",text})),
+    {label:"Exam focus",text:note.exam||""},{label:"Malayalam explanation",text:note.ml||""}
+   ];
+   const terms=q.replace(/[?.,!]/g," ").split(/\\s+/).filter((word:string)=>word.length>2&&!["what","when","where","which","who","does","this","that","with","from","about","explain","tell","please","give","can","you","the","and","for"].includes(word));
+   const scored=entries.map(entry=>({...entry,score:terms.reduce((sum:number,term:string)=>sum+((entry.label+" "+entry.text).toLowerCase().includes(term)?1:0),0)})).filter(entry=>entry.score>0).sort((a,b)=>b.score-a.score).slice(0,4);
+   setTutorAnswer(scored.length?"Eden's answer — "+question+"\\n\\n"+scored.map(item=>item.label+": "+item.text).join("\\n\\n"):"I couldn't match those exact words. Here is the topic overview to help you: "+(note.summary||topic.title)+"\\n\\nYou can ask me to explain simply, explain case laws, explain statutory provisions or prepare a 15-mark answer.");
+  }
  };
  const stopTutorSpeaking=()=>{if(typeof window!=="undefined"&&"speechSynthesis" in window)window.speechSynthesis.cancel();setTutorSpeaking(false);};
  const startTopicReader=()=>{if(!selectedTopic||!("speechSynthesis" in window))return;window.speechSynthesis.cancel();const utterance=new SpeechSynthesisUtterance(getTopicReadingText(selectedTopic));utterance.rate=readerRate;const voice=readerVoices.find(v=>v.name===readerVoice);if(voice)utterance.voice=voice;utterance.onstart=()=>setReaderState("reading");utterance.onend=()=>setReaderState("idle");utterance.onerror=()=>setReaderState("idle");readerUtterance.current=utterance;window.speechSynthesis.speak(utterance);};

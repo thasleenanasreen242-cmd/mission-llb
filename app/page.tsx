@@ -133,7 +133,8 @@ export default function Home(){
  const isTopicUnlocked=(id:string)=>{const index=currentOrderedTopics.findIndex(t=>t.id===id);return index<=0||currentOrderedTopics.slice(0,index).every(t=>topicProgress[t.id]==="Revised");};
  const xpByStatus:Record<string,number>={"Studying":10,"Learned":25,"Revised":50};
  const subjectXP=currentTopics.reduce((sum,t)=>sum+(xpByStatus[topicProgress[t.id]]||0),0);
- const subjectLevel=Math.floor(subjectXP/100)+1;\n const scholarRank=subjectXP>=1000?"Grandmaster":subjectXP>=500?"Legal Champion":subjectXP>=250?"Case Strategist":subjectXP>=100?"Law Explorer":"Rookie Scholar";
+ const subjectLevel=Math.floor(subjectXP/100)+1;
+ const scholarRank=subjectXP>=1000?"Grandmaster":subjectXP>=500?"Legal Champion":subjectXP>=250?"Case Strategist":subjectXP>=100?"Law Explorer":"Rookie Scholar";
  const earnedBadges=[...(revisedCount>=1?["First Victory"]:[]),...(revisedCount>=5?["Five Topics Strong"]:[]),...(revisedCount>=10?["Case Collector"]:[]),...(revisedCount>=25?["Legal Eagle"]:[]),...(topicCount>0&&revisedCount===topicCount?["Semester Champion"]:[])];
  const levelProgress=subjectXP%100;
  const unlockedCount=currentOrderedTopics.filter(t=>isTopicUnlocked(t.id)).length;

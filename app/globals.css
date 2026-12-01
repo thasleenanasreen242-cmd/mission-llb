@@ -195,3 +195,13 @@ footer{font-size:10px;color:#65717c}
 .reader-controls button,.reader-controls select{min-height:38px}
 .reader-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:10px}
 @media(max-width:700px){.reader-controls{top:0;gap:7px;padding:9px;}.reader-controls label{font-size:12px}.reader-controls select{max-width:135px}}
+
+
+/* Visual memory picture and active-recall trick cards */
+.topic-mnemonic{display:block}
+.memory-picture{margin-top:14px;padding:14px 16px;background:linear-gradient(135deg,#fff8e9,#fffdf8);border:1px solid #f0dfbd;border-radius:12px}
+.memory-picture-label{display:block;font-size:10px;font-weight:800;letter-spacing:.12em;color:#8a642d;margin-bottom:10px}
+.memory-picture-sequence{font-size:clamp(22px,4vw,32px);line-height:1.7;letter-spacing:.03em;word-break:break-word}
+.memory-picture p,.memory-trick p{font-size:13px;line-height:1.65;margin:8px 0 0;color:#5b5144}
+.memory-trick{margin-top:10px;padding:12px 15px;background:#f4f7fb;border:1px solid #e0e8f2;border-radius:10px}
+.memory-trick b{font-size:13px;color:#334b68}

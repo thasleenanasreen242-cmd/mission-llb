@@ -1,0 +1,1772 @@
+{
+  "source": "User-provided MissionLLB dashboard export (2026-10-19)",
+  "priorityLegend": {
+    "A+": "Highest priority",
+    "A": "High priority",
+    "B": "Medium priority",
+    "C": "Lower priority",
+    "D": "Lowest priority"
+  },
+  "topics": [
+    {
+      "id": "mveyo1rhr0fbr",
+      "subject": "contracts",
+      "priority": "A+",
+      "title": "Offer and acceptance: communication, completion and revocation",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhpf1sx",
+      "subject": "contracts",
+      "priority": "A+",
+      "title": "Invitation to offer; general offer; specific and cross offers",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhp8tuj",
+      "subject": "contracts",
+      "priority": "A+",
+      "title": "Capacity to contract: minor agreements and effects",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhn5soh",
+      "subject": "contracts",
+      "priority": "A+",
+      "title": "Consideration: rules, exceptions and privity",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rh8tads",
+      "subject": "contracts",
+      "priority": "A+",
+      "title": "Free consent: coercion, undue influence, fraud, misrepresentation",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rh3r11m",
+      "subject": "contracts",
+      "priority": "A+",
+      "title": "Mistake of fact and law; bilateral and unilateral mistake",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhydhdr",
+      "subject": "contracts",
+      "priority": "A+",
+      "title": "Lawful object and consideration; void agreements",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rh3ajim",
+      "subject": "contracts",
+      "priority": "A+",
+      "title": "Discharge of contract: performance, impossibility and frustration",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhm24jv",
+      "subject": "contracts",
+      "priority": "A+",
+      "title": "Anticipatory breach and actual breach",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhaavjr",
+      "subject": "contracts",
+      "priority": "A+",
+      "title": "Remedies for breach; damages and remoteness",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rh162nl",
+      "subject": "contracts",
+      "priority": "A+",
+      "title": "Hadley v Baxendale and kinds of damages",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rh040nv",
+      "subject": "contracts",
+      "priority": "A+",
+      "title": "Specific performance and injunctions",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhi4f9c",
+      "subject": "contracts",
+      "priority": "A+",
+      "title": "Quasi-contracts: unjust enrichment and statutory obligations",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhhmy6a",
+      "subject": "contracts",
+      "priority": "A+",
+      "title": "E-contracts, electronic acceptance, digital signatures and IT Act",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhkk0jw",
+      "subject": "contracts",
+      "priority": "A",
+      "title": "Nature and classification of contractual obligations",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhavwtr",
+      "subject": "contracts",
+      "priority": "A",
+      "title": "Performance of contracts and tender of performance",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhy96fu",
+      "subject": "contracts",
+      "priority": "A",
+      "title": "Novation, rescission, alteration and remission",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rh0i72l",
+      "subject": "contracts",
+      "priority": "A",
+      "title": "Standard form contracts and exemption clauses",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhmonrq",
+      "subject": "contracts",
+      "priority": "A",
+      "title": "Public policy and agreements opposed to public policy",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhmm4wn",
+      "subject": "contracts",
+      "priority": "B",
+      "title": "Intention to create legal relations",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhz7mr2",
+      "subject": "contracts",
+      "priority": "B",
+      "title": "Restraint of trade, marriage and legal proceedings",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhae2ys",
+      "subject": "contracts",
+      "priority": "B",
+      "title": "Uncertain agreements and wagering agreements",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rh13346",
+      "subject": "contracts",
+      "priority": "B",
+      "title": "Quantum meruit; accord and satisfaction",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhpba8l",
+      "subject": "contracts",
+      "priority": "B",
+      "title": "Declaratory and other equitable remedies",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhzdto5",
+      "subject": "contracts",
+      "priority": "C",
+      "title": "Historical development and theories of contract",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhkd081",
+      "subject": "contracts",
+      "priority": "C",
+      "title": "Rare classifications and theoretical approaches",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhss95z",
+      "subject": "contracts",
+      "priority": "D",
+      "title": "Low-frequency descriptive details and supplementary classifications",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhfj57l",
+      "subject": "torts",
+      "priority": "A+",
+      "title": "Negligence: duty of care, breach, damage and causation",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rh145ha",
+      "subject": "torts",
+      "priority": "A+",
+      "title": "Donoghue v Stevenson and neighbour principle",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rh8fdzj",
+      "subject": "torts",
+      "priority": "A+",
+      "title": "Contributory, composite and professional negligence",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rh9hadv",
+      "subject": "torts",
+      "priority": "A+",
+      "title": "Res ipsa loquitur",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rh7bnw9",
+      "subject": "torts",
+      "priority": "A+",
+      "title": "Last opportunity rule / last clear chance",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhvx2os",
+      "subject": "torts",
+      "priority": "A+",
+      "title": "Proximate cause, intervening cause and foreseeability",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhg5a6a",
+      "subject": "torts",
+      "priority": "A+",
+      "title": "Remoteness of damage",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhx2wv5",
+      "subject": "torts",
+      "priority": "A+",
+      "title": "Rylands v Fletcher: strict liability and exceptions",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhln8ah",
+      "subject": "torts",
+      "priority": "A+",
+      "title": "Absolute liability: M.C. Mehta and hazardous industries",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhqre58",
+      "subject": "torts",
+      "priority": "A+",
+      "title": "Vicarious liability: course of employment and independent contractors",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhvhuuw",
+      "subject": "torts",
+      "priority": "A+",
+      "title": "State and government liability in tort",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhcg7rc",
+      "subject": "torts",
+      "priority": "A+",
+      "title": "Injuria sine damnum; damnum sine injuria",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhckojw",
+      "subject": "torts",
+      "priority": "A+",
+      "title": "Ubi jus ibi remedium",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rh7bcfv",
+      "subject": "torts",
+      "priority": "A+",
+      "title": "General constituents of tort; tort vs crime and contract",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhx5ch0",
+      "subject": "torts",
+      "priority": "A+",
+      "title": "General defences in tort",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhgdowc",
+      "subject": "torts",
+      "priority": "A+",
+      "title": "Motor Vehicles Act: MACT, insurer liability and compulsory insurance",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhu5ked",
+      "subject": "torts",
+      "priority": "A+",
+      "title": "Motor accident compensation and no-fault liability",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhjkxf5",
+      "subject": "torts",
+      "priority": "A+",
+      "title": "Consumer Protection: consumer, defect and deficiency",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhtzyha",
+      "subject": "torts",
+      "priority": "A+",
+      "title": "Consumer commissions, complaints and remedies",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rh1osso",
+      "subject": "torts",
+      "priority": "A",
+      "title": "Defamation: libel, slander, defences and privileges",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rh4pe45",
+      "subject": "torts",
+      "priority": "A",
+      "title": "Nuisance: public and private nuisance",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rh2rmzo",
+      "subject": "torts",
+      "priority": "A",
+      "title": "Trespass to land and trespass to goods",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rh0kwqu",
+      "subject": "torts",
+      "priority": "A",
+      "title": "Conversion and detinue",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhtmib6",
+      "subject": "torts",
+      "priority": "A",
+      "title": "Joint tortfeasors and common liability",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rh8sqd0",
+      "subject": "torts",
+      "priority": "A",
+      "title": "Assault, battery and false imprisonment",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhra0o8",
+      "subject": "torts",
+      "priority": "A",
+      "title": "Malicious prosecution",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhrcbp8",
+      "subject": "torts",
+      "priority": "A",
+      "title": "Passing off and injurious / malicious falsehood",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rh2iq98",
+      "subject": "torts",
+      "priority": "A",
+      "title": "Negligent misstatement",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rh4xhc7",
+      "subject": "torts",
+      "priority": "B",
+      "title": "Economic torts: interference with contract or business",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhpathg",
+      "subject": "torts",
+      "priority": "B",
+      "title": "Intimidation, conspiracy and malice",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhpwodx",
+      "subject": "torts",
+      "priority": "B",
+      "title": "Further negligence doctrines and applications",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhg6ebz",
+      "subject": "torts",
+      "priority": "C",
+      "title": "Judicial and quasi-judicial acts",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhkrgqv",
+      "subject": "torts",
+      "priority": "C",
+      "title": "Parental and quasi-parental authority",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhjj6u5",
+      "subject": "torts",
+      "priority": "C",
+      "title": "Mistake, third-party fault and plaintiff’s fault",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhfdvgc",
+      "subject": "torts",
+      "priority": "C",
+      "title": "Necessity and statutory authority",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhbzhh4",
+      "subject": "torts",
+      "priority": "D",
+      "title": "Pigeon-hole theory and other tort theories",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhi29wv",
+      "subject": "torts",
+      "priority": "D",
+      "title": "Historical development and lower-frequency theory",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rh56q3g",
+      "subject": "family",
+      "priority": "A+",
+      "title": "Valid Hindu marriage: conditions, ceremonies and proof",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhed417",
+      "subject": "family",
+      "priority": "A+",
+      "title": "Void and voidable Hindu marriages",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhee012",
+      "subject": "family",
+      "priority": "A+",
+      "title": "Muslim marriage: essentials, capacity and validity",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rh57ca1",
+      "subject": "family",
+      "priority": "A+",
+      "title": "Valid, void and irregular Muslim marriages",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhc29al",
+      "subject": "family",
+      "priority": "A+",
+      "title": "Option of puberty and Muta marriage",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rh79fvx",
+      "subject": "family",
+      "priority": "A+",
+      "title": "Interfaith marriage issues under personal laws and SMA",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhjgrn0",
+      "subject": "family",
+      "priority": "A+",
+      "title": "Talaq-ul-sunnat and talaq-ul-biddat",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhmltw6",
+      "subject": "family",
+      "priority": "A+",
+      "title": "Ila, zihar, tafweez and delegated talaq",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhndelv",
+      "subject": "family",
+      "priority": "A+",
+      "title": "Khula, mubarat and other forms of Muslim divorce",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhzh5x2",
+      "subject": "family",
+      "priority": "A+",
+      "title": "Judicial and extra-judicial divorce; Dissolution of Muslim Marriages Act",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhkbcqn",
+      "subject": "family",
+      "priority": "A+",
+      "title": "Triple talaq and current legal position",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhidi7w",
+      "subject": "family",
+      "priority": "A+",
+      "title": "Restitution of conjugal rights (RCR)",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhwjni0",
+      "subject": "family",
+      "priority": "A+",
+      "title": "Judicial separation",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhmwrb4",
+      "subject": "family",
+      "priority": "A+",
+      "title": "Divorce under Hindu and Christian law; mutual consent",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhl2x6m",
+      "subject": "family",
+      "priority": "A+",
+      "title": "Irretrievable breakdown and matrimonial remedies",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhquor9",
+      "subject": "family",
+      "priority": "A+",
+      "title": "Guardianship under Hindu law; natural and testamentary guardians",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhnh613",
+      "subject": "family",
+      "priority": "A+",
+      "title": "Child custody and welfare principle",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhg7y9n",
+      "subject": "family",
+      "priority": "A+",
+      "title": "Adoption under Hindu law; conditions and effects",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhgr0h0",
+      "subject": "family",
+      "priority": "A+",
+      "title": "Legitimacy and acknowledgement of paternity",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhpbgc1",
+      "subject": "family",
+      "priority": "A+",
+      "title": "Maintenance: wife, divorced wife, children and parents",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhrz8on",
+      "subject": "family",
+      "priority": "A+",
+      "title": "Interim maintenance / pendente lite maintenance",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhb179k",
+      "subject": "family",
+      "priority": "A",
+      "title": "Dower / mahr: prompt and deferred",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhpup2n",
+      "subject": "family",
+      "priority": "A",
+      "title": "Iddat: purpose, duration and consequences",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhy5zfq",
+      "subject": "family",
+      "priority": "A",
+      "title": "Sources of Hindu, Muslim and Christian law",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rh3njsq",
+      "subject": "family",
+      "priority": "A",
+      "title": "Family Courts Act: jurisdiction and procedure",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rh9ci50",
+      "subject": "family",
+      "priority": "A",
+      "title": "Special Marriage Act: conditions and effects",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhy4gx6",
+      "subject": "family",
+      "priority": "A",
+      "title": "Dowry prohibition and legal remedies",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rh1okeq",
+      "subject": "family",
+      "priority": "A",
+      "title": "Uniform Civil Code: constitutional debate and issues",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhlf22g",
+      "subject": "family",
+      "priority": "A",
+      "title": "Concept and nature of marriage; kinds of marriage",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhkbiut",
+      "subject": "family",
+      "priority": "A",
+      "title": "Christian marriage and divorce basics",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhvmkbq",
+      "subject": "family",
+      "priority": "A",
+      "title": "Child marriage and related legislation",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rh4p30e",
+      "subject": "family",
+      "priority": "B",
+      "title": "Role of religion, custom and personal law",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rh8ngx2",
+      "subject": "family",
+      "priority": "B",
+      "title": "Who is Hindu, Muslim or Christian for personal law",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rht13rv",
+      "subject": "family",
+      "priority": "B",
+      "title": "Evolution and importance of family",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhs0g6n",
+      "subject": "family",
+      "priority": "B",
+      "title": "Compulsory registration of marriages",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rh03it3",
+      "subject": "family",
+      "priority": "B",
+      "title": "Remarriage and consequences of divorce",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhc8ai5",
+      "subject": "family",
+      "priority": "C",
+      "title": "Historical background and lower-frequency theory",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rho4q4s",
+      "subject": "constitution",
+      "priority": "A+",
+      "title": "Article 12: definition of State and instrumentality tests",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rh1lvim",
+      "subject": "constitution",
+      "priority": "A+",
+      "title": "Article 13: judicial review of laws and doctrines",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhqbjw1",
+      "subject": "constitution",
+      "priority": "A+",
+      "title": "Article 14: equality before law and reasonable classification",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhlg244",
+      "subject": "constitution",
+      "priority": "A+",
+      "title": "Article 15: prohibition of discrimination and affirmative action",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhsvelv",
+      "subject": "constitution",
+      "priority": "A+",
+      "title": "Article 16: equality of opportunity and reservation",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rh8rzde",
+      "subject": "constitution",
+      "priority": "A+",
+      "title": "Article 17: abolition of untouchability",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rh7q4pw",
+      "subject": "constitution",
+      "priority": "A+",
+      "title": "Article 19: freedoms, restrictions and reasonableness",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rh30zvs",
+      "subject": "constitution",
+      "priority": "A+",
+      "title": "Article 20: protection in respect of conviction for offences",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rh5bjae",
+      "subject": "constitution",
+      "priority": "A+",
+      "title": "Article 21: life, liberty, due process and expanded rights",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhfpoih",
+      "subject": "constitution",
+      "priority": "A+",
+      "title": "Article 21A: right to education",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rh81a3a",
+      "subject": "constitution",
+      "priority": "A+",
+      "title": "Article 22: arrest, detention and preventive detention",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhq46dx",
+      "subject": "constitution",
+      "priority": "A+",
+      "title": "Freedom of religion: Articles 25–28",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhpn3iy",
+      "subject": "constitution",
+      "priority": "A+",
+      "title": "Minority cultural and educational rights: Articles 29–30",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rh83lfe",
+      "subject": "constitution",
+      "priority": "A+",
+      "title": "Constitutional writs: habeas corpus, mandamus, certiorari, prohibition, quo warranto",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhqj7q7",
+      "subject": "constitution",
+      "priority": "A+",
+      "title": "Public Interest Litigation (PIL): standing, scope and limits",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rh6250u",
+      "subject": "constitution",
+      "priority": "A+",
+      "title": "Judicial review: grounds, scope and limits",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rh6bb8t",
+      "subject": "constitution",
+      "priority": "A",
+      "title": "Preamble: nature, objectives and interpretive role",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhxaj5m",
+      "subject": "constitution",
+      "priority": "A",
+      "title": "Basic Structure doctrine and amendment power",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rh2akpc",
+      "subject": "constitution",
+      "priority": "A",
+      "title": "Citizenship: constitutional provisions and statutory framework",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhpyfxk",
+      "subject": "constitution",
+      "priority": "A",
+      "title": "Directive Principles of State Policy (DPSP)",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhfc0wi",
+      "subject": "constitution",
+      "priority": "A",
+      "title": "Fundamental Rights and DPSP: relationship and harmonisation",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rh5mmqd",
+      "subject": "constitution",
+      "priority": "A",
+      "title": "Federalism: legislative, administrative and financial relations",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhufx8h",
+      "subject": "constitution",
+      "priority": "A",
+      "title": "Constitutional doctrines: severability, eclipse, waiver and pith and substance",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhnsblz",
+      "subject": "constitution",
+      "priority": "A",
+      "title": "Colourable legislation and repugnancy",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhns81r",
+      "subject": "constitution",
+      "priority": "A",
+      "title": "Constitutional amendment under Article 368",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhf62gb",
+      "subject": "constitution",
+      "priority": "A",
+      "title": "Separation of powers and checks and balances",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhqv1cn",
+      "subject": "constitution",
+      "priority": "A",
+      "title": "Independence of judiciary and judicial appointments",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhs8fe1",
+      "subject": "constitution",
+      "priority": "B",
+      "title": "Union and State executive; President and Governor",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhjsxm3",
+      "subject": "constitution",
+      "priority": "B",
+      "title": "Parliament and State legislatures; legislative procedure",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhbekfa",
+      "subject": "constitution",
+      "priority": "B",
+      "title": "Emergency provisions and their effects",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhjr6ea",
+      "subject": "constitution",
+      "priority": "B",
+      "title": "Constitutional bodies: Election Commission, CAG, UPSC and Finance Commission",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhornya",
+      "subject": "constitution",
+      "priority": "B",
+      "title": "Local self-government: Panchayats and Municipalities",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhevrfm",
+      "subject": "constitution",
+      "priority": "B",
+      "title": "Fundamental duties under Article 51A",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhc8n79",
+      "subject": "constitution",
+      "priority": "B",
+      "title": "Services under Union and States; tribunals",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhb4a3v",
+      "subject": "constitution",
+      "priority": "C",
+      "title": "Historical development and framing of the Constitution",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rht0h2o",
+      "subject": "constitution",
+      "priority": "C",
+      "title": "Schedules and supplementary constitutional provisions",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhcw45x",
+      "subject": "constitution",
+      "priority": "D",
+      "title": "Less frequently tested descriptive and historical details",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rh5e8z3",
+      "subject": "crimes",
+      "priority": "A+",
+      "title": "Elements of crime: actus reus and mens rea",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhcgynm",
+      "subject": "crimes",
+      "priority": "A+",
+      "title": "Stages of crime: intention, preparation, attempt and commission",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rh3daa0",
+      "subject": "crimes",
+      "priority": "A+",
+      "title": "Attempt: preparation vs attempt, proximity and impossible attempt",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhzp2e6",
+      "subject": "crimes",
+      "priority": "A+",
+      "title": "Inchoate offences: attempt, abetment and conspiracy",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rh94yt1",
+      "subject": "crimes",
+      "priority": "A+",
+      "title": "Abetment: instigation, conspiracy and intentional aid",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rh06qm9",
+      "subject": "crimes",
+      "priority": "A+",
+      "title": "Criminal conspiracy: agreement and ingredients",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhsl1vz",
+      "subject": "crimes",
+      "priority": "A+",
+      "title": "Common intention and joint liability",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhsndwj",
+      "subject": "crimes",
+      "priority": "A+",
+      "title": "Common object and unlawful assembly liability",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rh16c80",
+      "subject": "crimes",
+      "priority": "A+",
+      "title": "Common intention vs common object",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhk9cxw",
+      "subject": "crimes",
+      "priority": "A+",
+      "title": "General exceptions: overview and burden of proof",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhxxbd0",
+      "subject": "crimes",
+      "priority": "A+",
+      "title": "Mistake of fact and mistake of law",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhu3ble",
+      "subject": "crimes",
+      "priority": "A+",
+      "title": "Judicial acts and acts done under legal authority",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rho5hiy",
+      "subject": "crimes",
+      "priority": "A+",
+      "title": "Accident and necessity",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rh9cowz",
+      "subject": "crimes",
+      "priority": "A+",
+      "title": "Infancy and criminal responsibility of children",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhmgyjx",
+      "subject": "crimes",
+      "priority": "A+",
+      "title": "Unsoundness of mind / insanity defence",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhghj03",
+      "subject": "crimes",
+      "priority": "A+",
+      "title": "Intoxication: voluntary and involuntary",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhoy4oa",
+      "subject": "crimes",
+      "priority": "A+",
+      "title": "Consent and acts done in good faith",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhs7y9r",
+      "subject": "crimes",
+      "priority": "A+",
+      "title": "Compulsion / duress and trifling acts",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rh9xgz9",
+      "subject": "crimes",
+      "priority": "A+",
+      "title": "Private defence of body and property",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhyeyhl",
+      "subject": "crimes",
+      "priority": "A+",
+      "title": "Theories and kinds of punishment",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rh37bwu",
+      "subject": "crimes",
+      "priority": "A+",
+      "title": "Death penalty, rarest of rare and sentencing principles",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhyrb6d",
+      "subject": "crimes",
+      "priority": "A+",
+      "title": "Community service and punishment under BNS",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhi3pz1",
+      "subject": "crimes",
+      "priority": "A",
+      "title": "Criminal intention, knowledge, recklessness and negligence",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rh0ozwt",
+      "subject": "crimes",
+      "priority": "A",
+      "title": "Criminal negligence vs civil negligence; rashness",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhj4ebv",
+      "subject": "crimes",
+      "priority": "A",
+      "title": "Vicarious and corporate criminal liability",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhzul13",
+      "subject": "crimes",
+      "priority": "A",
+      "title": "Unlawful assembly, rioting and affray",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhcwnia",
+      "subject": "crimes",
+      "priority": "A",
+      "title": "Offences against public tranquillity",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhjebwl",
+      "subject": "crimes",
+      "priority": "A",
+      "title": "Election offences: bribery, undue influence, personation and false statements",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhmc0wa",
+      "subject": "crimes",
+      "priority": "A",
+      "title": "Territorial and extra-territorial jurisdiction",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhwz536",
+      "subject": "crimes",
+      "priority": "A",
+      "title": "General definitions: person, good faith, dishonestly, fraudulently, reason to believe, voluntarily",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhf0cyl",
+      "subject": "crimes",
+      "priority": "A",
+      "title": "Current Bharatiya Nyaya Sanhita (BNS) structure and changes",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhthf7p",
+      "subject": "crimes",
+      "priority": "B",
+      "title": "Crime vs tort; nature and functions of criminal law",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rh3utkw",
+      "subject": "crimes",
+      "priority": "B",
+      "title": "Criminal justice systems and history",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhaby0r",
+      "subject": "crimes",
+      "priority": "B",
+      "title": "False evidence and perjury",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rh2prs6",
+      "subject": "crimes",
+      "priority": "B",
+      "title": "Offences against public servants and contempt of lawful authority",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhdd82i",
+      "subject": "crimes",
+      "priority": "B",
+      "title": "Offences relating to armed forces",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhpzya8",
+      "subject": "crimes",
+      "priority": "B",
+      "title": "Organised crime and terrorism under BNS",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhroimr",
+      "subject": "crimes",
+      "priority": "C",
+      "title": "Parties to crime and detailed corporate liability",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhiqmoz",
+      "subject": "crimes",
+      "priority": "C",
+      "title": "Minor definitions, history and lower-frequency election offences",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rh2071o",
+      "subject": "crimes",
+      "priority": "D",
+      "title": "Supplementary historical details; use IPC references only for old PYQs",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rh37xfo",
+      "subject": "language",
+      "priority": "A+",
+      "title": "Actus non facit reum nisi mens sit rea",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhce45l",
+      "subject": "language",
+      "priority": "A+",
+      "title": "Damnum sine injuria",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhjfrml",
+      "subject": "language",
+      "priority": "A+",
+      "title": "Injuria sine damnum",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhhmaal",
+      "subject": "language",
+      "priority": "A+",
+      "title": "Nemo dat quod non habet",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rh9fu5y",
+      "subject": "language",
+      "priority": "A+",
+      "title": "Nemo judex in causa sua",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rh0j1lj",
+      "subject": "language",
+      "priority": "A+",
+      "title": "Delegatus non potest delegare",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhoe1wz",
+      "subject": "language",
+      "priority": "A+",
+      "title": "Volenti non fit injuria",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rh7ii3q",
+      "subject": "language",
+      "priority": "A+",
+      "title": "Res ipsa loquitur",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rh0p7gv",
+      "subject": "language",
+      "priority": "A+",
+      "title": "Novus actus interveniens",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rh2swe5",
+      "subject": "language",
+      "priority": "A+",
+      "title": "De minimis non curat lex",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhzgy77",
+      "subject": "language",
+      "priority": "A+",
+      "title": "Ignorantia juris non excusat",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rh8zz5i",
+      "subject": "language",
+      "priority": "A+",
+      "title": "Qui facit per alium facit per se",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhji07n",
+      "subject": "language",
+      "priority": "A+",
+      "title": "Fiat justitia ruat coelum",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rh2rqsx",
+      "subject": "language",
+      "priority": "A+",
+      "title": "Lis pendens",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rh05l2t",
+      "subject": "language",
+      "priority": "A+",
+      "title": "Ultra vires",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhbtler",
+      "subject": "language",
+      "priority": "A+",
+      "title": "Caveat emptor",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhlr7sl",
+      "subject": "language",
+      "priority": "A+",
+      "title": "Generalia specialibus non derogant",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rh0ssep",
+      "subject": "language",
+      "priority": "A+",
+      "title": "Expressio unius est exclusio alterius",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhq14he",
+      "subject": "language",
+      "priority": "A+",
+      "title": "Ut res magis valeat quam pereat",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rh3vy1w",
+      "subject": "language",
+      "priority": "A+",
+      "title": "Precedent and stare decisis: binding and persuasive precedent",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rh90h0z",
+      "subject": "language",
+      "priority": "A+",
+      "title": "Ratio decidendi and obiter dictum",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhycvvk",
+      "subject": "language",
+      "priority": "A+",
+      "title": "Custom as a source of law",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhd80vl",
+      "subject": "language",
+      "priority": "A+",
+      "title": "Legislation and delegated legislation",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhhbt6n",
+      "subject": "language",
+      "priority": "A+",
+      "title": "Drafting a plaint and written statement",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rh0fpwt",
+      "subject": "language",
+      "priority": "A+",
+      "title": "Affidavit: format, verification and purpose",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhgks9s",
+      "subject": "language",
+      "priority": "A+",
+      "title": "Bail application, appeal, revision and interlocutory application",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rh7dmzy",
+      "subject": "language",
+      "priority": "A+",
+      "title": "Complaint and petition drafting basics",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhzjxu3",
+      "subject": "language",
+      "priority": "A+",
+      "title": "Legal abbreviations: AIR, SCC, SCR, KLT, KLJ, CrLJ, CPJ, MLJ, ILR, BOMLR, SCJ, Crl.M.P.",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhfgwg5",
+      "subject": "language",
+      "priority": "A",
+      "title": "Court hierarchy and jurisdiction",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhae3rb",
+      "subject": "language",
+      "priority": "A",
+      "title": "Administrative tribunals",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhek484",
+      "subject": "language",
+      "priority": "A",
+      "title": "Constitutional writs and legal usage",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rh0raqe",
+      "subject": "language",
+      "priority": "A",
+      "title": "Law library and legal research basics",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhn7fzv",
+      "subject": "language",
+      "priority": "A",
+      "title": "Case reading, case comment and case citation",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rh47xoc",
+      "subject": "language",
+      "priority": "A",
+      "title": "Conveyancing and sale deed",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rh09743",
+      "subject": "language",
+      "priority": "A",
+      "title": "Memorandum of Association (MOA) and Articles of Association (AOA)",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhl4rse",
+      "subject": "language",
+      "priority": "A",
+      "title": "Amendment of pleadings",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhomvx1",
+      "subject": "language",
+      "priority": "B",
+      "title": "Definition of law, relevance and social change",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhtl7uu",
+      "subject": "language",
+      "priority": "B",
+      "title": "Legal language; civil vs criminal terminology",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhg56hv",
+      "subject": "language",
+      "priority": "B",
+      "title": "Sources and secondary sources of law",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhl1ljw",
+      "subject": "language",
+      "priority": "B",
+      "title": "Legal terms, phrases and idioms",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhta9nb",
+      "subject": "language",
+      "priority": "B",
+      "title": "Document and procedural basics",
+      "status": "Not started",
+      "notes": ""
+    },
+    {
+      "id": "mveyo1rhnwi9v",
+      "subject": "language",
+      "priority": "C",
+      "title": "General theory and low-frequency descriptive topics",
+      "status": "Not started",
+      "notes": ""
+    }
+  ]
+}

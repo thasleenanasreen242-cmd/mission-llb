@@ -265,7 +265,10 @@ footer{font-size:10px;color:#65717c}
  .reader-controls button{min-height:42px;font-size:12px}
  .reader-controls label{width:100%;display:flex;justify-content:space-between;gap:8px;grid-column:span 2}
  .reader-controls label select{max-width:none;min-width:0;flex:1;min-height:40px}
- .reader-live-text{max-height:55dvh;padding:13px;font-size:15px;line-height:1.85;overflow-wrap:anywhere}
+ /* On mobile, scroll the topic sheet itself; nested reader scrolling prevents the sticky toolbar from following the reader. */
+  .reader-live-text{max-height:none;height:auto;overflow:visible;padding:13px;font-size:15px;line-height:1.85;overflow-wrap:anywhere}
+  .reader-controls{position:sticky;top:0;z-index:40}
+  .reader-panel{overflow:visible}
  .reader-text-section h5{font-size:14px}
  .topic-back{width:100%;min-height:44px;margin-top:18px}
 }

@@ -205,3 +205,12 @@ footer{font-size:10px;color:#65717c}
 .memory-picture p,.memory-trick p{font-size:13px;line-height:1.65;margin:8px 0 0;color:#5b5144}
 .memory-trick{margin-top:10px;padding:12px 15px;background:#f4f7fb;border:1px solid #e0e8f2;border-radius:10px}
 .memory-trick b{font-size:13px;color:#334b68}
+
+
+/* Readable structured case-law narratives */
+.case-explanation{white-space:pre-line;text-align:left}
+.case-item{margin:13px 0 17px;padding:15px 16px;border:1px solid #e8e4e6;border-radius:10px;background:#fff}
+.case-item>b{display:block;color:#762e43;font-size:15px;margin-bottom:7px}
+.case-principle{font-size:13px;line-height:1.75}
+.case-explanation{font-size:13px;line-height:1.9;color:#3f4d5b;background:#f8f7f8;border-left:3px solid #9a4055;padding:13px 15px;border-radius:5px;margin:10px 0 0}
+.tutor-case p{white-space:pre-line}

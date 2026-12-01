@@ -1,14 +1,25 @@
 "use client";
 import { useMemo, useState } from "react";
-import { BookOpen, Search, GraduationCap, Clock3, Target, FileText, Scale, Landmark, Users, ShieldCheck, Languages, ChevronRight, Menu, X } from "lucide-react";
+import { BookOpen, Search, GraduationCap, Clock3, Target, FileText, Scale, Landmark, Users, ShieldCheck, Languages, ChevronRight, X } from "lucide-react";
+import priorityData from "./priority-topics.json";
 const subjects = [
  {code:"CP01",name:"Law of Contracts",short:"Contracts",units:5,icon:FileText,topics:["Introduction to contract","Offer and acceptance","Consideration","Capacity and free consent","Void agreements and performance"]},
  {code:"CP02",name:"Law of Torts",short:"Torts",units:5,icon:Scale,topics:["Nature and essentials of tort","General defences","Negligence","Vicarious liability","Remedies and consumer protection"]},
  {code:"CP03",name:"Constitutional Law – I",short:"Constitution I",units:5,icon:Landmark,topics:["Constitutional framework","Citizenship","Fundamental Rights","Right to Equality","Right to Freedom"]},
  {code:"CP04",name:"Family Law – I",short:"Family I",units:5,icon:Users,topics:["Sources of Hindu law","Marriage","Matrimonial remedies","Adoption and maintenance","Guardianship"]},
- {code:"CP05",name:"Law of Crimes – I",short:"Crimes I",units:5,icon:ShieldCheck,topics:["基本 principles of criminal liability","General explanations","General exceptions","Abetment and conspiracy","Offences against the human body"]},
+ {code:"CP05",name:"Law of Crimes – I",short:"Crimes I",units:5,icon:ShieldCheck,topics:["Basic principles of criminal liability","General explanations","General exceptions","Abetment and conspiracy","Offences against the human body"]},
  {code:"OP01",name:"Legal Language",short:"Legal Language",units:4,icon:Languages,topics:["Legal terminology","Legal maxims","Interpretation and construction","Legal drafting","Procedural language"]},
 ];
+const priorityOrder = ["A+", "A", "B", "C", "D"] as const;
+const priorityMeta: Record<string, {label:string; description:string}> = {
+ "A+": {label:"Top priority",description:"Start here — the highest-priority topics in your dashboard"},
+ "A": {label:"High priority",description:"Study after completing the A+ topics"},
+ "B": {label:"Medium priority",description:"Next layer of preparation"},
+ "C": {label:"Lower priority",description:"Cover after the higher-priority topics"},
+ "D": {label:"Lowest priority",description:"Final supplementary revision"},
+};
+const allPriorityTopics = priorityData.topics as {id:string;subject:string;priority:string;title:string;status:string;notes:string}[];
+
 export default function Home(){
  const [query,setQuery]=useState(""); const [active,setActive]=useState("All subjects"); const [selected,setSelected]=useState<string|null>(null);
  const filtered=useMemo(()=>subjects.filter(s=>(s.name+" "+s.code+" "+s.topics.join(" ")).toLowerCase().includes(query.toLowerCase())&&(active==="All subjects"||s.code===active)),[query,active]);
@@ -22,6 +33,6 @@ export default function Home(){
  <div className="subject-grid">{filtered.map((s,i)=><button className="subject-card" key={s.code} onClick={()=>setSelected(s.code)}><div className="card-top"><div className="subject-icon"><s.icon size={21}/></div><span>{s.code}</span></div><h3>{s.name}</h3><p>{s.topics.slice(0,2).join(" · ")}</p><div className="card-foot"><span>{s.units} learning units <span className="dot">•</span> Notes & practice</span><ChevronRight size={17}/></div></button>)}</div>
  <div className="bottom-note"><div className="note-icon"><GraduationCap size={20}/></div><div><b>Study with purpose</b><p>Each subject will grow into a complete study area with syllabus-aligned notes, landmark cases, PYQs, model answers and revision tests.</p></div></div>
  <footer>MISSION LLB <span>INDEPENDENT STUDY WORKSPACE</span><span>Built for focused learning.</span></footer></div></section>
- {current&&<div className="modal-backdrop" onClick={()=>setSelected(null)}><section className="subject-modal" onClick={e=>e.stopPropagation()}><button className="close" onClick={()=>setSelected(null)}><X size={19}/></button><div className="eyebrow">{current.code} • FIRST SEMESTER</div><h2>{current.name}</h2><p className="modal-intro">Your subject workspace. Use this outline as a starting point; topics will be aligned with the official university syllabus and your class materials.</p><h4>Learning outline</h4><ol>{current.topics.map(t=><li key={t}>{t}</li>)}</ol><div className="resource-grid"><div><FileText size={18}/><b>Study materials</b><span>Notes & module guides</span></div><div><BookOpen size={18}/><b>Previous questions</b><span>PYQs & model answers</span></div><div><Scale size={18}/><b>Case law library</b><span>Principles & judgments</span></div></div><p className="disclaimer">Content is a starter outline, not a verified reproduction of the official syllabus. Upload your syllabus and reference materials to populate this workspace accurately.</p></section></div>}
+ {current&&<div className="modal-backdrop" onClick={()=>setSelected(null)}><section className="subject-modal priority-modal" onClick={e=>e.stopPropagation()}><button className="close" onClick={()=>setSelected(null)}><X size={19}/></button><div className="eyebrow">{current.code} • FIRST SEMESTER</div><h2>{current.name}</h2><p className="modal-intro">Priority-wise topic list imported from your MissionLLB dashboard. Complete the topics in priority order, starting with A+.</p><div className="priority-summary"><span><b>{allPriorityTopics.filter(t=>t.subject===({CP01:"contracts",CP02:"torts",CP03:"constitution",CP04:"family",CP05:"crimes",OP01:"language"} as Record<string,string>)[current.code]).length}</b> topics</span><span>A+ → A → B → C → D</span></div>{priorityOrder.map(priority=>{const subjectKey=({CP01:"contracts",CP02:"torts",CP03:"constitution",CP04:"family",CP05:"crimes",OP01:"language"} as Record<string,string>)[current.code];const items=allPriorityTopics.filter(t=>t.subject===subjectKey&&t.priority===priority);return items.length>0?<section className="priority-group" key={priority}><div className="priority-heading"><span className={"priority-badge priority-"+priority.replace("+","plus")}>{priority}</span><div><b>{priorityMeta[priority].label}</b><small>{priorityMeta[priority].description}</small></div><em>{items.length}</em></div><ol>{items.map(t=><li key={t.id}>{t.title}</li>)}</ol></section>:null})}<div className="resource-grid"><div><FileText size={18}/><b>Study materials</b><span>Notes & module guides</span></div><div><BookOpen size={18}/><b>Previous questions</b><span>PYQs & model answers</span></div><div><Scale size={18}/><b>Case law library</b><span>Principles & judgments</span></div></div><p className="disclaimer">Content is a starter outline, not a verified reproduction of the official syllabus. Upload your syllabus and reference materials to populate this workspace accurately.</p></section></div>}
  </main>
 }

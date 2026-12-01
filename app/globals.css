@@ -103,3 +103,12 @@ footer{font-size:10px;color:#65717c}
 .note-pending p{margin:7px 0 0}
 .topic-back{margin-top:18px;border:1px solid #842e42;background:#842e42;color:white;border-radius:7px;padding:10px 16px;font-size:13px}
 @media(max-width:700px){.topic-open{font-size:13px}.topic-modal{padding:25px 19px}.topic-modal ol{padding-left:20px}.case-item{padding:10px}.topic-book-link{font-size:10px}}
+
+
+/* Priority-based study material presentation */
+.priority-depth{background:#f8f0f2;border-left:4px solid #842e42;padding:11px 14px;border-radius:5px;color:#6e2c3d;font-size:13px;line-height:1.65;margin:14px 0}
+.topic-modal>h4{margin-top:25px}
+.topic-modal ol{padding-left:24px}
+.topic-modal ol li{padding:3px 0 5px}
+.study-illustration{font-size:14px;line-height:1.8;color:#40505d;background:#f6f8fa;border:1px solid #e4e9ed;border-radius:8px;padding:14px 16px}
+@media(max-width:700px){.priority-depth,.study-illustration{font-size:13px;line-height:1.75}}

@@ -68,3 +68,18 @@ footer{font-size:10px;color:#65717c}
  .resource-grid b{font-size:14px}.resource-grid span{font-size:13px}
  .disclaimer{font-size:11px}
 }
+
+
+/* Individual topic progress tracker */
+.topic-progress-overview{background:#fbf8f6;border:1px solid #eee5df;border-radius:9px;padding:14px 15px;margin:0 0 20px}
+.topic-progress-label{display:flex;justify-content:space-between;align-items:center;font-size:13px;color:#34414d;margin-bottom:9px}
+.topic-progress-label span{font-weight:700;color:var(--wine)}
+.topic-progress-track{height:8px;border-radius:20px;background:#e9e5e2;overflow:hidden}
+.topic-progress-track span{display:block;height:100%;background:#842e42;border-radius:20px;transition:width .2s ease}
+.topic-progress-overview small{display:block;font-size:11px;color:#66717c;margin-top:8px}
+.tracked-topic-list{list-style:decimal}
+.tracked-topic-list li{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:6px 0;border-bottom:1px solid #f0f1f2}
+.tracked-topic-title{flex:1;min-width:0}
+.tracked-topic-list select{flex:0 0 125px;max-width:45%;border:1px solid #dfe4e8;background:#fff;border-radius:6px;padding:7px 8px;color:#34414d;font:12px Arial,Helvetica,sans-serif;outline-color:#842e42}
+.tracked-topic-list select:focus{border-color:#842e42}
+@media(max-width:700px){.tracked-topic-list li{align-items:flex-start;gap:8px}.tracked-topic-list select{flex-basis:116px;font-size:11px;padding:7px 5px}.topic-progress-overview small{font-size:10px}}

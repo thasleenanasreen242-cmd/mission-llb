@@ -1,0 +1,456 @@
+{
+  "version": 1,
+  "subject": "torts",
+  "notes": {
+    "mveyo1rhfj57l": {
+      "summary": "Negligence is the breach of a legal duty to take reasonable care, causing damage to the claimant.",
+      "law": [
+        "Duty of care: the defendant must owe the claimant a duty recognised by law.",
+        "Breach: conduct falls below the standard of a reasonable person in the circumstances.",
+        "Causation: the breach must be an actual and legally proximate cause of the harm.",
+        "Damage: actionable damage must be proved; negligence is generally not actionable without damage."
+      ],
+      "cases": [
+        [
+          "Donoghue v Stevenson (1932)",
+          "Established the neighbour principle as a foundation for a duty of care."
+        ],
+        [
+          "Municipal Corporation of Delhi v Subhagwanti (1966)",
+          "Collapse of a clock tower supported an inference of negligence against the authority responsible for its maintenance."
+        ],
+        [
+          "Jacob Mathew v State of Punjab (2005)",
+          "Explained the standard for professional and medical negligence; criminal negligence requires a higher degree than civil negligence."
+        ]
+      ],
+      "exam": "Define negligence and explain its four essentials with case law. Distinguish breach of duty from causation.",
+      "ml": "ഒരാൾ പാലിക്കേണ്ട reasonable care പാലിക്കാതിരിക്കുകയും അതുവഴി മറ്റൊരാൾക്ക് നിയമപരമായി പരിഹരിക്കാവുന്ന നഷ്ടം സംഭവിക്കുകയും ചെയ്യുന്നതാണ് negligence."
+    },
+    "mveyo1rh145ha": {
+      "summary": "Donoghue v Stevenson is the leading House of Lords decision that articulated the neighbour principle in negligence.",
+      "law": [
+        "A manufacturer may owe a duty of care to the ultimate consumer where the product reaches the consumer without a reasonable opportunity for intermediate examination.",
+        "A neighbour is a person so closely and directly affected by one's act that they ought reasonably to be contemplated."
+      ],
+      "cases": [
+        [
+          "Donoghue v Stevenson [1932] AC 562",
+          "A consumer became ill after allegedly finding a decomposed snail in a bottle of ginger beer. The House of Lords recognised a manufacturer's duty to the ultimate consumer."
+        ],
+        [
+          "Caparo Industries plc v Dickman (1990)",
+          "Outlined foreseeability, proximity and whether it is fair, just and reasonable to impose a duty in the relevant context."
+        ]
+      ],
+      "exam": "Explain the facts, decision and significance of Donoghue v Stevenson. State the neighbour principle.",
+      "ml": "ഈ കേസിൽ manufacturer-ന് നേരിട്ട് contract ഇല്ലാത്ത ultimate consumer-നോടും duty of care ഉണ്ടാകാമെന്ന് അംഗീകരിച്ചു."
+    },
+    "mveyo1rh8fdzj": {
+      "summary": "Contributory negligence concerns the claimant's own failure to take reasonable care. Composite negligence involves negligence of two or more defendants causing the same damage.",
+      "law": [
+        "Contributory negligence may reduce damages according to the claimant's share of responsibility, subject to the applicable statute and facts.",
+        "In composite negligence, an innocent claimant may generally recover the whole compensation from any one or more joint tortfeasors, leaving contribution between defendants.",
+        "Professional negligence is assessed against the standard of a reasonably competent professional in that field."
+      ],
+      "cases": [
+        [
+          "T.O. Anthony v Karvarnan (2008)",
+          "Supreme Court clarified the distinction between contributory and composite negligence in motor accident claims."
+        ],
+        [
+          "Khenyei v New India Assurance Co. Ltd. (2015)",
+          "Explained the claimant's right in composite negligence and the inter se liability of wrongdoers."
+        ],
+        [
+          "Jacob Mathew v State of Punjab (2005)",
+          "Discussed the standard and proof relevant to medical professional negligence."
+        ]
+      ],
+      "exam": "Distinguish contributory negligence and composite negligence. Add the rule on apportionment and relevant cases.",
+      "ml": "Contributory negligence-ൽ claimant-നും സ്വന്തം നഷ്ടത്തിൽ പങ്കുണ്ട്. Composite negligence-ൽ ഒന്നിലധികം defendants-ന്റെ negligence ആണ് ഒരേ നഷ്ടത്തിന് കാരണം."
+    },
+    "mveyo1rh9hadv": {
+      "summary": "Res ipsa loquitur means 'the thing speaks for itself'. It is an evidentiary principle allowing negligence to be inferred from the nature of the accident.",
+      "law": [
+        "The event must ordinarily not occur if proper care is used.",
+        "The instrumentality causing the harm was under the defendant's management or control, as appropriate to the facts.",
+        "The circumstances must make the explanation more consistent with negligence than with an innocent cause.",
+        "It is a rule of evidence, not a separate tort; the ultimate burden remains governed by the law of evidence."
+      ],
+      "cases": [
+        [
+          "Municipal Corporation of Delhi v Subhagwanti (1966)",
+          "A clock tower collapsed and caused deaths; the circumstances supported application of res ipsa loquitur."
+        ],
+        [
+          "Scott v London and St Katherine Docks Co. (1865)",
+          "Established the classic formulation where objects under the defendant's control fell and injured the claimant."
+        ]
+      ],
+      "exam": "Explain the doctrine, essentials, evidentiary effect and limitations of res ipsa loquitur.",
+      "ml": "സംഭവത്തിന്റെ സ്വഭാവം തന്നെ negligence ഉണ്ടായിരിക്കാമെന്ന് സൂചിപ്പിക്കുന്ന സാഹചര്യത്തിൽ കോടതി negligence infer ചെയ്യാം."
+    },
+    "mveyo1rh7bnw9": {
+      "summary": "The last opportunity rule historically considered which party had the final effective chance to avoid the accident despite the other's negligence.",
+      "law": [
+        "It developed as a method of dealing with contributory negligence.",
+        "Modern courts generally assess causation and apportionment under applicable statutes and principles rather than treating the rule as an automatic complete answer.",
+        "Do not confuse it with the broader question of whether the defendant's conduct remained a proximate cause."
+      ],
+      "cases": [
+        [
+          "Davies v Mann (1842)",
+          "A claimant's donkey was negligently left fettered on a highway; the defendant driving a wagon had the last opportunity to avoid the accident."
+        ],
+        [
+          "T.O. Anthony v Karvarnan (2008)",
+          "Useful Indian authority for distinguishing contributory and composite negligence; apply modern apportionment principles carefully."
+        ]
+      ],
+      "exam": "Discuss the last opportunity rule and explain its historical relationship with contributory negligence.",
+      "ml": "അപകടം ഒഴിവാക്കാൻ അവസാനത്തെ യഥാർത്ഥ അവസരം ഏത് കക്ഷിക്കായിരുന്നു എന്നതിനെ അടിസ്ഥാനമാക്കിയുള്ള പഴയ doctrine ആണ്."
+    },
+    "mveyo1rhvx2os": {
+      "summary": "Proximate cause identifies a sufficiently close legal cause of the harm. An intervening act may break the chain of causation if it is sufficiently independent and unforeseeable.",
+      "law": [
+        "Factual causation asks whether the harm would have occurred but for the defendant's conduct.",
+        "Legal causation limits liability to consequences sufficiently connected to the breach.",
+        "A foreseeable intervening event will not necessarily break the chain; an extraordinary independent event may do so.",
+        "The precise test depends on the type of claim and governing precedent."
+      ],
+      "cases": [
+        [
+          "The Wagon Mound (No. 1) (1961)",
+          "Liability in negligence was limited by reasonable foreseeability of the kind of damage."
+        ],
+        [
+          "Haynes v Harwood (1935)",
+          "A rescuer's intervention in response to danger created by the defendant did not automatically break the chain."
+        ],
+        [
+          "Scott v Shepherd (1773)",
+          "Illustrates causation where acts of others were responses to the danger created."
+        ]
+      ],
+      "exam": "Explain proximate cause, foreseeability and novus actus interveniens with illustrations.",
+      "ml": "Proximate cause എന്നത് നഷ്ടവുമായി നിയമപരമായി അടുത്ത ബന്ധമുള്ള കാരണമാണ്. ഇടയിൽ വരുന്ന independent സംഭവമൊന്ന് causal chain മുറിക്കാം."
+    },
+    "mveyo1rhg5a6a": {
+      "summary": "Remoteness limits the kinds of loss for which a tortfeasor is legally responsible.",
+      "law": [
+        "The defendant is not liable for every consequence in an endless chain.",
+        "In negligence, reasonable foreseeability of the kind or type of damage is central.",
+        "The precise extent of damage need not always be foreseeable if the kind of damage was foreseeable; the thin-skull rule may apply."
+      ],
+      "cases": [
+        [
+          "The Wagon Mound (No. 1) (1961)",
+          "Established reasonable foreseeability of the kind of damage as the test for remoteness in negligence."
+        ],
+        [
+          "Smith v Leech Brain & Co. Ltd. (1962)",
+          "Illustrated the thin-skull rule: take the claimant as found once the relevant kind of injury is foreseeable."
+        ],
+        [
+          "Hughes v Lord Advocate (1963)",
+          "Exact manner of occurrence need not be foreseeable if the general type of harm is foreseeable."
+        ]
+      ],
+      "exam": "Discuss remoteness of damage and compare foreseeability with the direct-consequence approach.",
+      "ml": "പ്രതിയുടെ പ്രവൃത്തിയുടെ എല്ലാ ദൂരസ്ഥ ഫലങ്ങൾക്കും liability ഉണ്ടാകില്ല. നിയമം അംഗീകരിക്കുന്ന പരിധിയിലുള്ള foreseeable damage-നാണ് സാധാരണ ഉത്തരവാദിത്തം."
+    },
+    "mveyo1rhx2wv5": {
+      "summary": "Rylands v Fletcher established a rule of strict liability for escape of a dangerous thing brought onto land for a non-natural use.",
+      "law": [
+        "The defendant brings onto land and accumulates something likely to cause mischief if it escapes.",
+        "There must be a non-natural or special use of land in the traditional formulation.",
+        "The thing escapes and causes damage.",
+        "Traditional exceptions include claimant's own default, consent, act of God, act of a stranger and statutory authority, subject to the governing law."
+      ],
+      "cases": [
+        [
+          "Rylands v Fletcher (1868)",
+          "Reservoir water escaped through old mine workings and flooded the claimant's mine; strict liability was recognised."
+        ],
+        [
+          "Read v J. Lyons & Co. Ltd. (1947)",
+          "Reaffirmed the requirement of escape from the defendant's land or control."
+        ],
+        [
+          "M.C. Mehta v Union of India (Oleum Gas Leak) (1987)",
+          "Indian Supreme Court developed the distinct rule of absolute liability for hazardous industries."
+        ]
+      ],
+      "exam": "State the rule in Rylands v Fletcher, its essentials and exceptions. Distinguish strict and absolute liability.",
+      "ml": "അപകടസാധ്യതയുള്ള വസ്തു land-ൽ ശേഖരിച്ച് അത് escape ചെയ്ത് damage ഉണ്ടാക്കിയാൽ ചില സാഹചര്യങ്ങളിൽ negligence തെളിയിക്കാതെ liability വരാം."
+    },
+    "mveyo1rhln8ah": {
+      "summary": "Indian law recognises absolute and non-delegable liability for enterprises engaged in hazardous or inherently dangerous activities.",
+      "law": [
+        "An enterprise carrying on a hazardous or inherently dangerous activity owes an absolute and non-delegable duty to the community.",
+        "If harm results from the activity, the enterprise is absolutely liable to compensate those affected.",
+        "The rule is not subject to the traditional exceptions available under Rylands v Fletcher.",
+        "Compensation should bear a relationship to the magnitude and capacity of the enterprise."
+      ],
+      "cases": [
+        [
+          "M.C. Mehta v Union of India (1987) 1 SCC 395",
+          "Oleum gas escaped from a Shriram unit in Delhi. Supreme Court formulated the rule of absolute liability for hazardous enterprises."
+        ],
+        [
+          "Indian Council for Enviro-Legal Action v Union of India (1996)",
+          "Applied strong polluter-pays and remediation principles against polluting industries."
+        ]
+      ],
+      "exam": "Explain absolute liability in India and distinguish it from the rule in Rylands v Fletcher.",
+      "ml": "അപകടകരമായ വ്യവസായം നടത്തുന്ന enterprise-ന് community-യോട് absolute, non-delegable duty ഉണ്ട്. Rylands-ലെ exceptions ഇവിടെ ബാധകമല്ല."
+    },
+    "mveyo1rhqre58": {
+      "summary": "Vicarious liability makes one person answerable for a tort committed by another because of a legally recognised relationship, especially employer and employee.",
+      "law": [
+        "A tort must have been committed by the employee.",
+        "The relationship must be one capable of giving rise to vicarious liability, commonly employment.",
+        "The tort must be sufficiently connected with the course of employment; merely being at work is not enough.",
+        "An employer is generally not vicariously liable for a true independent contractor's tort, subject to recognised exceptions and non-delegable duties."
+      ],
+      "cases": [
+        [
+          "State of Rajasthan v Vidhyawati (1962)",
+          "State held liable for negligence of a government driver acting in the course of employment."
+        ],
+        [
+          "Sitaram Motilal Kalal v Santanuprasad Jaishankar Bhatt (1966)",
+          "Discussed when an employer is liable for an employee's act and the course-of-employment requirement."
+        ],
+        [
+          "Lister v Hesley Hall Ltd. (2001)",
+          "Illustrated the close-connection approach to employee wrongdoing."
+        ]
+      ],
+      "exam": "Define vicarious liability. Explain essentials, course of employment and independent contractors with cases.",
+      "ml": "Employer-employee ബന്ധത്തിൽ employee ജോലി നിർവഹിക്കുന്നതിനിടെ tort ചെയ്താൽ ചില സാഹചര്യങ്ങളിൽ employer-നും liability ഉണ്ടാകും."
+    },
+    "mveyo1rhvhuuw": {
+      "summary": "State liability in tort concerns when the government may be sued and held liable for wrongful acts of its servants.",
+      "law": [
+        "Article 300 of the Constitution deals with the capacity of the Union and States to sue and be sued.",
+        "Older case law distinguished sovereign and non-sovereign functions; the distinction has been criticised and narrowed in later decisions.",
+        "Constitutional public-law compensation for violation of fundamental rights is distinct from an ordinary private-law tort claim.",
+        "Always identify the nature of the function, the remedy sought and the controlling precedent."
+      ],
+      "cases": [
+        [
+          "State of Rajasthan v Vidhyawati (1962)",
+          "Recognised State liability for negligence of a government servant performing a non-sovereign function."
+        ],
+        [
+          "Kasturi Lal Ralia Ram Jain v State of U.P. (1965)",
+          "Applied the sovereign-function defence on its facts."
+        ],
+        [
+          "N. Nagendra Rao & Co. v State of A.P. (1994)",
+          "Narrowed the scope of immunity and emphasised accountability, while recognising limited core sovereign functions."
+        ]
+      ],
+      "exam": "Trace the development of State liability in tort with reference to Article 300 and leading cases.",
+      "ml": "Government servants ചെയ്ത tort-ന് State ഉത്തരവാദിയാകുമോ എന്നതാണ് വിഷയം. Article 300, sovereign function, non-sovereign function എന്നിവ ശ്രദ്ധിക്കുക."
+    },
+    "mveyo1rhcg7rc": {
+      "summary": "Injuria sine damnum means violation of a legal right without proof of actual loss; damnum sine injuria means actual loss without violation of a legal right.",
+      "law": [
+        "Injuria sine damnum: infringement of a legal right is actionable even where no measurable loss is proved, subject to the nature of the right and remedy.",
+        "Damnum sine injuria: damage alone is not actionable where the defendant has violated no legal right.",
+        "The maxims distinguish legal injury from factual or financial damage."
+      ],
+      "cases": [
+        [
+          "Ashby v White (1703)",
+          "A qualified voter was wrongfully prevented from voting; infringement of the legal right was actionable despite no financial loss."
+        ],
+        [
+          "Gloucester Grammar School Case (1410)",
+          "A rival school caused financial loss by lawful competition; damage without legal injury was not actionable."
+        ],
+        [
+          "Bhim Singh v State of J&K (1985)",
+          "Unlawful detention of an MLA led to public-law compensation for violation of constitutional rights."
+        ]
+      ],
+      "exam": "Explain both maxims and distinguish them with facts and principles from cases.",
+      "ml": "Injuria sine damnum = യഥാർത്ഥ സാമ്പത്തിക നഷ്ടമില്ലെങ്കിലും legal right ലംഘിച്ചു. Damnum sine injuria = നഷ്ടമുണ്ടെങ്കിലും legal right ലംഘിച്ചിട്ടില്ല."
+    },
+    "mveyo1rhckojw": {
+      "summary": "Ubi jus ibi remedium means where there is a legal right, there is a remedy.",
+      "law": [
+        "The maxim expresses the principle that recognised legal rights should ordinarily have an effective remedy.",
+        "It does not create a remedy for every moral wrong or hardship; the right must be recognised by law.",
+        "The remedy may be damages, injunction, declaration, constitutional relief or another remedy provided by law.",
+        "Remedies may be limited by statutory bars, jurisdiction, limitation, immunity or equitable principles."
+      ],
+      "cases": [
+        [
+          "Ashby v White (1703)",
+          "Recognised a remedy for infringement of the right to vote even without proof of actual loss."
+        ],
+        [
+          "Bhim Singh v State of J&K (1985)",
+          "Supreme Court awarded compensation for unlawful detention violating fundamental rights."
+        ],
+        [
+          "D.K. Basu v State of West Bengal (1997)",
+          "Recognised public-law compensation as a remedy for established violations of fundamental rights in custodial contexts."
+        ]
+      ],
+      "exam": "Explain the maxim, its scope, limitations and relationship with Article 32 and Article 226.",
+      "ml": "നിയമം അംഗീകരിച്ച ഒരു right ലംഘിക്കപ്പെട്ടാൽ അതിന് സാധാരണയായി ഒരു legal remedy ഉണ്ടായിരിക്കണം. Moral wrong മാത്രം മതിയാകില്ല."
+    },
+    "mveyo1rh7bcfv": {
+      "summary": "A tort is a civil wrong, independent of contract, for which the usual remedy is an action for unliquidated damages, subject to recognised exceptions.",
+      "law": [
+        "There must be a wrongful act or omission.",
+        "The conduct must violate a legal duty fixed by law, owed generally to persons or a class of persons.",
+        "The wrong must be of a kind for which civil law provides a remedy.",
+        "Tort differs from crime (public wrong prosecuted by the State) and breach of contract (breach of a voluntarily assumed obligation)."
+      ],
+      "cases": [
+        [
+          "Donoghue v Stevenson (1932)",
+          "Illustrates a duty imposed by law independently of contract."
+        ],
+        [
+          "Rookes v Barnard (1964)",
+          "Discussed categories of exemplary damages in English tort law; use only where relevant to the prescribed course."
+        ]
+      ],
+      "exam": "Define tort and explain its essential elements. Distinguish tort, crime and breach of contract.",
+      "ml": "Tort ഒരു civil wrong ആണ്. Duty നിയമം തന്നെ നിശ്ചയിക്കുന്നു; contract പോലെ കക്ഷികൾ സ്വമേധയാ ഏറ്റെടുത്ത ബാധ്യത മാത്രമല്ല."
+    },
+    "mveyo1rhx5ch0": {
+      "summary": "General defences are circumstances which may excuse or defeat liability even where the claimant establishes a prima facie tort.",
+      "law": [
+        "Volenti non fit injuria: free and informed consent to the risk.",
+        "Plaintiff's own default / contributory negligence: may defeat or reduce recovery depending on the rule applicable.",
+        "Inevitable accident: harm could not have been avoided despite reasonable care.",
+        "Act of God: extraordinary natural event beyond human foresight and control.",
+        "Necessity, private defence, statutory authority and acts of third parties may apply in defined circumstances."
+      ],
+      "cases": [
+        [
+          "Hall v Brooklands Auto-Racing Club (1933)",
+          "Voluntary spectators accepted ordinary inherent risks of motor racing."
+        ],
+        [
+          "Smith v Baker (1891)",
+          "Mere knowledge of risk does not necessarily amount to voluntary consent."
+        ],
+        [
+          "Nichols v Marsland (1876)",
+          "Illustrated the defence of act of God in exceptional natural circumstances."
+        ],
+        [
+          "Stanley v Powell (1891)",
+          "Illustrated inevitable accident where injury occurred despite reasonable care."
+        ]
+      ],
+      "exam": "Discuss the general defences available in an action for tort, with illustrations and cases.",
+      "ml": "Prima facie tort തെളിഞ്ഞാലും consent, inevitable accident, Act of God, necessity തുടങ്ങിയ defences ബാധകമായാൽ liability ഒഴിവാകാം."
+    },
+    "mveyo1rhgdowc": {
+      "summary": "The Motor Vehicles Act, 1988 provides a statutory framework for third-party insurance and compensation for motor accident victims.",
+      "law": [
+        "Section 146 generally requires insurance against third-party risks for use of motor vehicles in public places, subject to statutory terms.",
+        "Section 147 sets out requirements of policies and limits of liability.",
+        "Sections 165–168 provide for Motor Accidents Claims Tribunals and adjudication of compensation claims.",
+        "Section 149 addresses the insurer's duty to satisfy judgments/awards in the circumstances specified by the Act; check current amendments and the applicable policy defence provisions."
+      ],
+      "cases": [
+        [
+          "National Insurance Co. Ltd. v Swaran Singh (2004)",
+          "Explained insurer liability and policy-breach issues, including the pay-and-recover approach in appropriate cases."
+        ],
+        [
+          "Sarla Verma v Delhi Transport Corporation (2009)",
+          "Set out a structured approach to calculating dependency compensation."
+        ],
+        [
+          "National Insurance Co. Ltd. v Pranay Sethi (2017)",
+          "Clarified computation of future prospects and conventional heads of compensation."
+        ]
+      ],
+      "exam": "Explain compulsory third-party insurance, MACT jurisdiction and insurer liability under the Motor Vehicles Act, 1988.",
+      "ml": "Motor accident victims-ന് compensation ലഭിക്കാൻ MACT സംവിധാനവും third-party compulsory insurance-ഉം പ്രധാനമാണ്."
+    },
+    "mveyo1rhu5ked": {
+      "summary": "Motor accident compensation law includes fault-based claims and specified no-fault compensation mechanisms under the Motor Vehicles Act.",
+      "law": [
+        "The Act provides compensation routes that may not require the claimant to prove wrongful act, neglect or default in the same way as a fault-based claim.",
+        "Section 164, as amended, provides fixed no-fault compensation for death or grievous hurt, subject to the current statutory text.",
+        "Section 161 concerns hit-and-run motor accidents and statutory compensation; verify the current scheme and rules.",
+        "For exam answers, distinguish older Section 140 no-fault references in pre-amendment materials from the current statutory framework."
+      ],
+      "cases": [
+        [
+          "National Insurance Co. Ltd. v Pranay Sethi (2017)",
+          "Important for computation of compensation in death claims."
+        ],
+        [
+          "Sarla Verma v Delhi Transport Corporation (2009)",
+          "Provides the multiplier method framework used in compensation calculations."
+        ],
+        [
+          "Deepal Girishbhai Soni v United India Insurance Co. Ltd. (2004)",
+          "Discussed the former Section 163A structured-formula remedy; read in its historical statutory context."
+        ]
+      ],
+      "exam": "Explain no-fault liability and distinguish it from fault-based compensation under the Motor Vehicles Act.",
+      "ml": "No-fault compensation-ൽ claimant negligence തെളിയിക്കേണ്ട ബാധ്യത കുറവോ ഇല്ലാതെയോ ആയിരിക്കും; ഏത് section ബാധകമാണെന്ന് current amendment നോക്കി എഴുതണം."
+    },
+    "mveyo1rhjkxf5": {
+      "summary": "The Consumer Protection Act, 2019 protects consumers against defective goods, deficient services and specified unfair or restrictive practices.",
+      "law": [
+        "A consumer generally buys goods or hires/avails services for consideration, subject to statutory exclusions such as specified commercial-purpose transactions.",
+        "Defect relates to fault or shortcoming in goods; deficiency relates to fault or inadequacy in service.",
+        "The Act recognises consumer commissions and other consumer-protection mechanisms.",
+        "Use the statutory definitions and exclusions in Sections 2(7), 2(10) and 2(11) of the 2019 Act, as relevant."
+      ],
+      "cases": [
+        [
+          "Laxmi Engineering Works v P.S.G. Industrial Institute (1995)",
+          "Explained the commercial-purpose exclusion under the former 1986 Act; useful with care when discussing the 2019 Act."
+        ],
+        [
+          "Indian Medical Association v V.P. Shantha (1995)",
+          "Held that medical services generally fall within consumer law, subject to the stated exceptions under the former Act."
+        ],
+        [
+          "Emaar MGF Land Ltd. v Aftab Singh (2019)",
+          "Discussed that an arbitration clause does not by itself bar a consumer complaint."
+        ]
+      ],
+      "exam": "Define consumer, defect and deficiency under the Consumer Protection Act, 2019. Explain the scope of protection.",
+      "ml": "Goods-ൽ defect, service-ൽ deficiency ഉണ്ടായാൽ Consumer Protection Act പ്രകാരം consumer-ന് പരിഹാരം തേടാം."
+    },
+    "mveyo1rhtzyha": {
+      "summary": "Consumer Commissions adjudicate consumer disputes and may grant statutory relief including repair, replacement, refund and compensation.",
+      "law": [
+        "The Consumer Protection Act, 2019 provides District, State and National Consumer Disputes Redressal Commissions.",
+        "Jurisdiction is determined by the consideration paid and the current rules, not merely the compensation claimed; verify the latest notified pecuniary limits before an exam.",
+        "A complaint may be filed by persons and entities authorised under the Act, including a consumer, recognised consumer association and government, subject to statutory conditions.",
+        "Reliefs include removal of defect, replacement, refund, compensation, discontinuance of unfair practices and other orders under the Act."
+      ],
+      "cases": [
+        [
+          "Emaar MGF Land Ltd. v Aftab Singh (2019)",
+          "Consumer remedy is not automatically excluded by an arbitration agreement."
+        ],
+        [
+          "National Seeds Corporation Ltd. v M. Madhusudhan Reddy (2012)",
+          "Farmers could pursue consumer remedies for defective seeds under the former Act."
+        ]
+      ],
+      "exam": "Describe the three-tier consumer redressal mechanism, complaint procedure and remedies under the 2019 Act.",
+      "ml": "District, State, National Consumer Commissions എന്ന മൂന്ന് തലങ്ങളിലൂടെയാണ് consumer dispute പരിഹരിക്കുന്നത്. നിലവിലെ pecuniary limits പ്രത്യേകം പരിശോധിക്കുക."
+    }
+  }
+}

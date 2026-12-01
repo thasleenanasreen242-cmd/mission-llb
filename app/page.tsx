@@ -75,7 +75,7 @@ export default function Home(){
    ...(note.revision||[]).map((text:string)=>({label:"Revision point",text})),
    {label:"Exam focus",text:note.exam||""},{label:"Malayalam explanation",text:note.ml||""}
   ];
-  const terms=q.replace(/[?.,!]/g," ").split(/\\s+/).filter((word:string)=>word.length>2&&!["what","when","where","which","who","does","this","that","with","from","about","explain","tell","please","give","can","you","the","and","for"].includes(word));
+  const terms=q.replace(/[?.,!]/g," ").split(/\s+/).filter((word:string)=>word.length>2&&!["what","when","where","which","who","does","this","that","with","from","about","explain","tell","please","give","can","you","the","and","for"].includes(word));
   const scored=entries.map(entry=>({...entry,score:terms.reduce((sum:number,term:string)=>sum+((entry.label+" "+entry.text).toLowerCase().includes(term)?1:0),0)})).filter(entry=>entry.score>0).sort((a,b)=>b.score-a.score).slice(0,3);
   if(scored.length){setTutorAnswer("Question: "+question+"\\n\\n"+scored.map(item=>item.label+": "+item.text).join("\\n\\n")+"\\n\\nBased on the study notes for "+topic.title+".");}
   else{setTutorAnswer("I couldn't find a direct answer in this topic's prepared notes. Try asking about its definition, essentials, statutory provisions, illustrations or a named case law.");}

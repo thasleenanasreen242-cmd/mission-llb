@@ -764,6 +764,149 @@
       ],
       "ml": "Article 16 സർക്കാർ ജോലികളിൽ equality of opportunity ഉറപ്പാക്കുന്നു. Clause (4) മതിയായ representation ഇല്ലാത്ത backward class-ുകൾക്ക് reservation അനുവദിക്കുന്നു. Promotion reservation-ന് Article 16(4A) ബാധകം. Indra Sawhney, M. Nagaraj, Jarnail Singh എന്നീ കേസുകൾ പ്രധാനമാണ്.",
       "priorityDepth": "A+ — Prepare clause-wise analysis, reservation framework, constitutional amendments and the Indra Sawhney–Nagaraj–Jarnail Singh line of cases."
+    },
+    "mveyo1rh7q4pw": {
+      "summary": "Article 19(1) guarantees six freedoms to citizens: speech and expression, peaceful assembly, association, movement, residence and profession/business. These freedoms are not absolute; clauses (2)–(6) permit only constitutionally specified reasonable restrictions.",
+      "sections": [
+        "Article 19(1)(a): freedom of speech and expression.",
+        "Article 19(1)(b): assemble peaceably and without arms.",
+        "Article 19(1)(c): form associations, unions or co-operative societies.",
+        "Article 19(1)(d): move freely throughout India.",
+        "Article 19(1)(e): reside and settle in any part of India.",
+        "Article 19(1)(g): practise any profession or carry on any occupation, trade or business.",
+        "Article 19(2): reasonable restrictions on speech on the listed grounds.",
+        "Articles 19(3)–(6): restrictions applicable to assembly, association, movement/residence and profession/business, respectively."
+      ],
+      "law": [
+        "Article 19 rights are available to citizens, unlike Articles 14 and 21 which protect every person. State whether the claimant is a citizen before applying Article 19.",
+        "Article 19(1)(a) protects expression through words, writing, art, press and other forms of communication. It also protects the right to receive information and, in appropriate contexts, commercial speech.",
+        "Article 19(2) permits reasonable restrictions only on the enumerated grounds: sovereignty and integrity of India, security of the State, friendly relations with foreign States, public order, decency or morality, contempt of court, defamation and incitement to an offence.",
+        "A restriction must be imposed by law, fall within a listed ground and be reasonable. Executive dislike or a general appeal to public interest is not enough.",
+        "Article 19(1)(b) protects peaceful assembly without arms, subject to reasonable restrictions in the interests of sovereignty and integrity of India or public order under Article 19(3).",
+        "Article 19(1)(c) protects association and unions, subject to sovereignty and integrity, public order and morality under Article 19(4). It does not guarantee that every association will achieve its objectives.",
+        "Articles 19(1)(d) and (e) protect movement and residence, subject to reasonable restrictions under Article 19(5) in the interests of the general public or protection of Scheduled Tribes.",
+        "Article 19(1)(g) protects occupation, trade and business, subject to reasonable restrictions under Article 19(6), including professional qualifications and State monopolies.",
+        "The proportionality approach requires a legitimate aim and a suitable, necessary and balanced restriction. The precise standard is applied in context and with the relevant clause."
+      ],
+      "explanation": [
+        "Identify the exact freedom under Article 19(1) relied upon and confirm the claimant is a citizen.",
+        "Identify the State law or action restricting that freedom.",
+        "Match the restriction to the correct clause (2)–(6); do not use a ground listed for speech to justify a restriction on another freedom.",
+        "Ask whether the restriction is imposed by law, pursues a permitted ground and is reasonable/proportionate.",
+        "Conclude by balancing the right and the constitutionally permitted restriction."
+      ],
+      "cases": [
+        [
+          "Romesh Thappar v State of Madras (1950)",
+          "The Supreme Court treated freedom of circulation of a journal as part of freedom of speech and expression and struck down a restriction not justified by the then text of Article 19(2)."
+        ],
+        [
+          "Brij Bhushan v State of Delhi (1950)",
+          "Pre-censorship of a newspaper was held unconstitutional under the then constitutional framework, illustrating the importance of press freedom."
+        ],
+        [
+          "Bennett Coleman & Co. v Union of India (1973)",
+          "Newsprint restrictions that affected newspaper circulation and content were examined as restrictions on press freedom under Article 19(1)(a)."
+        ],
+        [
+          "Shreya Singhal v Union of India (2015)",
+          "The Supreme Court struck down Section 66A of the IT Act for vagueness and overbreadth and clarified the distinction between discussion, advocacy and incitement in speech analysis."
+        ],
+        [
+          "Anuradha Bhasin v Union of India (2020)",
+          "The Court recognised that freedom of speech and trade through the internet receives constitutional protection under Article 19, and required publication and review of internet shutdown orders."
+        ],
+        [
+          "Modern Dental College v State of Madhya Pradesh (2016)",
+          "Explained proportionality in the context of restrictions on professional/educational activity and Article 19(6)."
+        ]
+      ],
+      "illustration": "A district authority prohibits every public meeting indefinitely, without a law-based reason or consideration of less restrictive measures. The blanket restriction may fail Article 19(1)(b) read with Article 19(3). A limited restriction on a particular route during a specific emergency may be justified if lawful, necessary and reasonable.",
+      "exam": "15 marks: Explain the six freedoms guaranteed under Article 19(1) and the reasonable restrictions under clauses (2)–(6). Discuss freedom of speech and expression with leading cases.",
+      "revision": [
+        "Only citizens enjoy Article 19 rights.",
+        "Six freedoms: speech; assembly; association; movement; residence; profession/business.",
+        "Restrictions must fit the correct clause (2)–(6).",
+        "Speech grounds: eight enumerated grounds in Article 19(2).",
+        "Shreya Singhal: discussion, advocacy, incitement; Section 66A struck down.",
+        "Anuradha Bhasin: internet-based speech/trade; shutdown safeguards."
+      ],
+      "ml": "Article 19 പൗരന്മാർക്ക് ആറു freedoms നൽകുന്നു. ഇവ absolute അല്ല. ഓരോ freedom-നും അനുബന്ധമായ clause (2) മുതൽ (6) വരെ പറഞ്ഞിരിക്കുന്ന grounds-ൽ മാത്രം reasonable restrictions ഏർപ്പെടുത്താം. Speech restriction പരിശോധിക്കുമ്പോൾ Article 19(2)-ലെ എട്ട് grounds കൃത്യമായി എഴുതണം.",
+      "priorityDepth": "A+ — Full essay: six freedoms, clause-wise restrictions, reasonableness/proportionality and leading press/digital speech cases."
+    },
+    "mveyo1rh5bjae": {
+      "summary": "Article 21 provides that no person shall be deprived of life or personal liberty except according to procedure established by law. Judicial interpretation has expanded the meaning of life to include dignity and several conditions necessary for a meaningful human existence.",
+      "sections": [
+        "Article 21: protection of life and personal liberty.",
+        "Article 14: non-arbitrariness and fairness in State action.",
+        "Article 19: freedoms read together with Article 21 where applicable.",
+        "Article 21A: separate Fundamental Right to free and compulsory education for children aged six to fourteen.",
+        "Articles 32 and 226: remedies for enforcement."
+      ],
+      "law": [
+        "Article 21 protects every person, citizen or non-citizen. “Life” means more than mere animal existence; it includes living with human dignity.",
+        "In A.K. Gopalan, the Court initially adopted a narrower approach to the relationship between Articles 19 and 21. Maneka Gandhi later transformed the doctrine by requiring any procedure depriving liberty to be just, fair and reasonable, and by reading Articles 14, 19 and 21 together.",
+        "The expression “procedure established by law” requires a valid law and a fair, just and reasonable procedure; an arbitrary or oppressive procedure may fail constitutional review.",
+        "The Supreme Court has recognised several dimensions of Article 21, including livelihood, privacy, speedy trial, legal aid, health, shelter and a clean environment, subject to the context and doctrinal limits of each right.",
+        "The right to privacy is a Fundamental Right protected under Part III, including Article 21 and the freedoms and liberties recognised elsewhere in the Constitution.",
+        "Article 21 does not mean that every desirable social benefit is automatically an enforceable Fundamental Right. Explain the specific doctrinal basis and case law for the claimed right.",
+        "Article 21A separately guarantees free and compulsory education for children aged six to fourteen. Do not confuse Article 21 with Article 21A.",
+        "Article 21 protections also shape criminal procedure, arrest, detention, custodial safeguards and fair-trial guarantees."
+      ],
+      "explanation": [
+        "Identify the person whose life or personal liberty is affected; Article 21 protects every person.",
+        "Identify the State action and the law or procedure authorising it.",
+        "Ask whether the procedure is legally valid and fair, just and reasonable, not arbitrary.",
+        "Identify the particular dimension of life/liberty claimed (dignity, privacy, livelihood, speedy trial, legal aid, health, environment, etc.).",
+        "Apply the relevant precedent and explain whether the facts fall within its principle.",
+        "State the constitutional remedy, if a violation is established."
+      ],
+      "cases": [
+        [
+          "A.K. Gopalan v State of Madras (1950)",
+          "An early narrow interpretation of Article 21 treated procedure established by law as procedure enacted by a valid law; the approach to interrelationship of Fundamental Rights was later transformed."
+        ],
+        [
+          "Maneka Gandhi v Union of India (1978)",
+          "The Supreme Court held that the procedure under Article 21 must be fair, just and reasonable and read Articles 14, 19 and 21 together. It is the foundational case for the modern due-process interpretation."
+        ],
+        [
+          "Francis Coralie Mullin v Administrator, Union Territory of Delhi (1981)",
+          "Explained that the right to life includes living with human dignity and basic necessities of life."
+        ],
+        [
+          "Olga Tellis v Bombay Municipal Corporation (1985)",
+          "Recognised livelihood as an integral facet of the right to life, while holding that the right is subject to lawful and fair procedure."
+        ],
+        [
+          "Hussainara Khatoon v State of Bihar (1979)",
+          "Recognised speedy trial as an essential part of Article 21 and addressed prolonged detention of undertrial prisoners."
+        ],
+        [
+          "K.S. Puttaswamy v Union of India (2017)",
+          "A nine-judge Bench unanimously recognised privacy as a Fundamental Right, protected through the guarantees of Part III including Articles 14, 19 and 21."
+        ],
+        [
+          "D.K. Basu v State of West Bengal (1997)",
+          "Laid down safeguards against custodial abuse and guidelines relating to arrest and detention, grounded in constitutional protections including Article 21."
+        ],
+        [
+          "Subhash Kumar v State of Bihar (1991)",
+          "Recognised the right to enjoy pollution-free water and air as part of Article 21, while cautioning against misuse of public-interest litigation."
+        ]
+      ],
+      "illustration": "A person is detained under a law that permits arbitrary deprivation of liberty without a fair procedure. The court examines the law and the procedure under Article 21, read with Article 14 and, where relevant, Article 19. If the process is arbitrary or unfair, the deprivation may be unconstitutional.",
+      "exam": "15 marks: Explain the scope of the right to life and personal liberty under Article 21. Trace its development from A.K. Gopalan to Maneka Gandhi and discuss the expansion of Article 21 through case law.",
+      "revision": [
+        "Article 21 protects every person.",
+        "Life = dignified human existence, not mere survival.",
+        "A.K. Gopalan: early narrow approach.",
+        "Maneka Gandhi: fair, just, reasonable procedure; Articles 14, 19, 21 together.",
+        "Recognised facets: livelihood, speedy trial, privacy, legal aid, health, environment.",
+        "Puttaswamy: privacy Fundamental Right."
+      ],
+      "ml": "Article 21 ഓരോ വ്യക്തിക്കും life and personal liberty സംരക്ഷിക്കുന്നു. Maneka Gandhi കേസിന് ശേഷം deprivation of liberty നടത്താനുള്ള procedure fair, just and reasonable ആയിരിക്കണം. Life എന്നത് വെറും ജീവിച്ചിരിക്കുക മാത്രമല്ല; dignity, livelihood, privacy, speedy trial തുടങ്ങിയവയും സാഹചര്യാനുസരണം ഇതിൽ ഉൾപ്പെടുന്നു.",
+      "priorityDepth": "A+ — Prepare the historical development, golden triangle, expanded meanings of life, privacy and leading judgments."
     }
   },
   "contracts": {

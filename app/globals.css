@@ -118,3 +118,17 @@ footer{font-size:10px;color:#65717c}
 .study-essay{font-size:15px;line-height:1.95;color:#344252;white-space:pre-line;text-align:justify}
 .case-principle{font-weight:600;color:#394858;line-height:1.7;margin:7px 0}
 .case-explanation{font-size:14px;line-height:1.85;color:#4c5968;background:#f7f8fa;border-left:3px solid #9a4055;padding:10px 13px;border-radius:4px;margin:8px 0 13px}
+
+
+/* Built-in topic note text reader */
+.reader-panel{margin:16px 0 20px;padding:14px 15px;border:1px solid #eadfe2;border-radius:10px;background:#fbf7f7}
+.reader-heading{display:flex;align-items:center;justify-content:space-between;gap:10px;color:#283746;font-size:13px}
+.reader-heading span{font-size:11px;color:#842e42;font-weight:700}
+.reader-controls{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin:11px 0}
+.reader-controls button{border:1px solid #d8c9cd;background:white;color:#713044;border-radius:6px;padding:8px 11px;font-size:12px;font-weight:600;cursor:pointer}
+.reader-controls button:first-child{background:#842e42;border-color:#842e42;color:#fff}
+.reader-controls button:disabled{opacity:.4;cursor:not-allowed}
+.reader-controls label{display:flex;align-items:center;gap:5px;color:#52606c;font-size:11px}
+.reader-controls select{max-width:155px;border:1px solid #dfe3e6;border-radius:5px;background:#fff;padding:7px;color:#34414d;font-size:11px}
+.reader-panel small{font-size:11px;color:#697580;line-height:1.5}
+@media(max-width:700px){.reader-panel{padding:12px}.reader-controls{gap:6px}.reader-controls button{padding:8px 9px}.reader-controls label{width:100%;justify-content:space-between}.reader-controls label select{flex:1}}

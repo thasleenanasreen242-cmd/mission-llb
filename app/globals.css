@@ -18,3 +18,53 @@
 .priority-group ol{margin:9px 0 0;padding-left:25px;color:#56616b;font-size:11px;line-height:1.8}
 .priority-group li{padding:2px 0 2px 3px}
 @media(max-width:700px){.priority-modal{padding:25px 20px}.priority-summary{gap:10px}.priority-heading small{line-height:1.4}}
+
+
+/* Readability improvements */
+:root{--ink:#17212b;--muted:#586574;--line:#dfe4e8}
+body{font-family:Arial,Helvetica,sans-serif;font-size:15px;line-height:1.6;color:#17212b;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+button,input{font-family:Arial,Helvetica,sans-serif}
+.brand b{font-size:14px}.brand span{font-size:10px;color:#66717c}
+.side-label{font-size:11px;color:#626e79}.nav{font-size:14px;color:#46525e}.nav-code{font-size:11px;color:#64717d}
+.mini-card b{font-size:14px}.mini-card p{font-size:12px;line-height:1.7;color:#5f5145}.tiny{font-size:10px}
+.crumb{font-size:13px;color:#596673}.term{font-size:11px;color:#596673}
+.eyebrow{font-size:11px;letter-spacing:1.2px}
+.welcome h1{font-family:Georgia,'Times New Roman',serif;font-size:38px;line-height:1.25}
+.welcome p{font-size:14px;line-height:1.8;color:#536171}
+.welcome-art span{font-size:9px}
+.stat strong{font-size:22px}.stat span{font-size:12px;color:#596673}
+.section-head h2{font-family:Georgia,'Times New Roman',serif;font-size:28px}
+.section-head p{font-size:13px;color:#596673}
+.count{font-size:11px;color:#596673}
+.search{height:42px}.search input{font-size:14px}.search input::placeholder{color:#697581}
+.filter{font-size:12px;color:#4f5b67}
+.subject-card{min-height:185px;padding:19px}
+.card-top>span{font-size:11px;color:#596673}
+.subject-card h3{font-family:Georgia,'Times New Roman',serif;font-size:18px}
+.subject-card>p{font-size:13px;line-height:1.65;color:#596673;min-height:42px}
+.card-foot{font-size:11px;color:#596673}
+.bottom-note b{font-size:15px}.bottom-note p{font-size:12px;line-height:1.7;color:#596673}
+footer{font-size:10px;color:#65717c}
+.subject-modal h2{font-family:Georgia,'Times New Roman',serif;font-size:30px}
+.modal-intro{font-size:14px;line-height:1.75;color:#4f5d69}
+.priority-summary{font-size:12px;color:#4f5d69}
+.priority-heading b{font-size:14px}.priority-heading small{font-size:12px;color:#5e6974}
+.priority-heading em{font-size:12px}
+.priority-badge{font-size:13px}
+.priority-group ol{font-size:14px;line-height:1.85;color:#34414d}
+.resource-grid b{font-size:13px;color:#25313d}
+.resource-grid span{font-size:12px;line-height:1.55;color:#536171}
+.disclaimer{font-size:11px;line-height:1.7;color:#765b37}
+@media(max-width:700px){
+ body{font-size:15px}
+ .welcome h1{font-size:32px}
+ .welcome p{font-size:13px}
+ .term{font-size:10px}
+ .stat strong{font-size:19px}.stat span{font-size:10px}
+ .section-head h2{font-size:24px}.section-head p{font-size:12px}
+ .subject-card h3{font-size:18px}.subject-card>p{font-size:13px}
+ .card-foot{font-size:11px}
+ .priority-group ol{font-size:14px}
+ .resource-grid b{font-size:14px}.resource-grid span{font-size:13px}
+ .disclaimer{font-size:11px}
+}

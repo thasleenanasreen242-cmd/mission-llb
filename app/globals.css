@@ -174,3 +174,16 @@ footer{font-size:10px;color:#65717c}
 .tutor-answer>b{display:flex;align-items:center;gap:5px;color:#762e43;font-size:12px}
 .tutor-answer p{white-space:pre-wrap;font-size:12px;line-height:1.8;color:#394754}
 @media(max-width:700px){.tutor-ask-row{flex-direction:column}.tutor-ask-row>button{align-self:flex-end}.tutor-suggestions button{font-size:9px}}
+
+
+/* Clear paragraph layout for the read-along study reader */
+.reader-live-text{font-family:Georgia,"Times New Roman",serif;font-size:16px;line-height:1.9;letter-spacing:.005em;color:#334155;padding:20px 22px;background:#fff;border:1px solid #e8e9ed;border-radius:12px;max-height:560px;overflow:auto}
+.reader-text-section{margin:0 0 25px;padding:0 0 18px;border-bottom:1px solid #edf0f2}
+.reader-text-section:last-child{border-bottom:0;margin-bottom:0;padding-bottom:0}
+.reader-text-section h5{font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:1.45;font-weight:750;color:#762e43;margin:0 0 12px;letter-spacing:.01em}
+.reader-text-section p{margin:0 0 13px;text-align:left;white-space:pre-wrap;overflow-wrap:anywhere}
+.reader-text-section p:last-child{margin-bottom:0}
+.reader-word-clickable{cursor:pointer;border-radius:3px;transition:background .12s ease,color .12s ease}
+.reader-word-clickable:hover{background:#f7e9ed;color:#762e43}
+.reader-word-active{background:#ffe28a;color:#392b08;border-radius:3px;box-shadow:0 0 0 2px #ffe28a;font-weight:700}
+@media(max-width:700px){.reader-live-text{font-size:15px;line-height:1.85;padding:15px;max-height:60vh}.reader-text-section h5{font-size:13px}}

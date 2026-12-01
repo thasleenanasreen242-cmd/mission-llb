@@ -161,3 +161,16 @@ footer{font-size:10px;color:#65717c}
 .tutor-speaking:after{content:"";position:absolute;inset:-7px;border:2px solid #b97989;border-radius:20px;animation:tutor-pulse 1.1s ease-out infinite}
 @keyframes tutor-bob{from{transform:translateY(0) rotate(-3deg)}to{transform:translateY(-5px) rotate(3deg)}}
 @keyframes tutor-pulse{from{transform:scale(.9);opacity:.8}to{transform:scale(1.18);opacity:0}}
+
+/* Ask the Mission Tutor */
+.tutor-ask{margin:14px 0 10px;padding:13px;background:#fff;border:1px solid #eadfe2;border-radius:9px}
+.tutor-ask>label{display:block;font-size:12px;font-weight:700;color:#702b40;margin-bottom:8px}
+.tutor-ask-row{display:flex;gap:7px}
+.tutor-ask-row input{min-width:0;flex:1;border:1px solid #d9dfe4;border-radius:7px;padding:10px 11px;font:13px Arial,sans-serif;color:#263746;outline-color:#842e42}
+.tutor-ask-row>button,.tutor-answer>button{border:0;background:#842e42;color:#fff;border-radius:7px;padding:9px 15px;font-weight:700;font-size:12px}
+.tutor-suggestions{display:flex;flex-wrap:wrap;gap:6px;margin-top:9px}
+.tutor-suggestions button{border:1px solid #eadde1;background:#fbf6f7;color:#743347;border-radius:20px;padding:6px 9px;font-size:10px}
+.tutor-answer{margin-top:12px;padding:12px;background:#f8f5f6;border-left:3px solid #842e42;border-radius:5px}
+.tutor-answer>b{display:flex;align-items:center;gap:5px;color:#762e43;font-size:12px}
+.tutor-answer p{white-space:pre-wrap;font-size:12px;line-height:1.8;color:#394754}
+@media(max-width:700px){.tutor-ask-row{flex-direction:column}.tutor-ask-row>button{align-self:flex-end}.tutor-suggestions button{font-size:9px}}

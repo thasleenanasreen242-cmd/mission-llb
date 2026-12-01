@@ -28,7 +28,7 @@ const progressOptions:TopicProgress[]=["Not started","Studying","Learned","Revis
 type TopicQuizQuestion={question:string;options:string[];correctIndex:number;explanation:string};
 function buildTopicQuiz(topicId:string):TopicQuizQuestion[]{
  const topic=allPriorityTopics.find(t=>t.id===topicId);const note=topicNotes[topicId];if(!topic||!note)return [];
- const clean=(value:string)=>value.replace(/\\s+/g," ").trim().replace(/^[-•\\d.)\\s]+/,"").slice(0,260);
+ const clean=(value:string)=>value.replace(/\s+/g," ").trim().replace(/^[-•\d.)\s]+/,"").slice(0,260);
  const own=[...(note.sections||[]),...(note.law||[]),...(note.explanation||[]),...(note.revision||[]),...(note.cases||[]).map((c:[string,string,string?])=>c[1]),note.summary||"",note.exam||""] .map(clean).filter(x=>x.length>35);
  const unique=[...new Set(own)];
  const other=allPriorityTopics.filter(t=>t.id!==topicId).flatMap(t=>{const n=topicNotes[t.id];return n?[...(n.law||[]),...(n.explanation||[]),...(n.sections||[]),...(n.cases||[]).map((c:[string,string,string?])=>c[1])]:[];}).map(clean).filter(x=>x.length>35);
@@ -60,7 +60,9 @@ export default function Home(){
  const [query,setQuery]=useState(""); const [active,setActive]=useState("All subjects"); const [selected,setSelected]=useState<string|null>(null); const [selectedTopic,setSelectedTopic]=useState<string|null>(null);
  const [topicProgress,setTopicProgress]=useState<Record<string,TopicProgress>>({});
  const [progressReady,setProgressReady]=useState(false);
- const [rewardMessage,setRewardMessage]=useState("");\n const [quizAnswers,setQuizAnswers]=useState<Record<number,number>>({});\n const [quizSubmitted,setQuizSubmitted]=useState(false);
+ const [rewardMessage,setRewardMessage]=useState("");
+ const [quizAnswers,setQuizAnswers]=useState<Record<number,number>>({});
+ const [quizSubmitted,setQuizSubmitted]=useState(false);
  const [readerState,setReaderState]=useState<"idle"|"reading"|"paused">("idle");
  const [readerCharIndex,setReaderCharIndex]=useState(0);
  const [tutorSpeaking,setTutorSpeaking]=useState(false);
@@ -85,7 +87,7 @@ export default function Home(){
   const sectionLines=(note.sections||[]).map((x:string)=>"• "+x);
   const lawLines=(note.law||[]).map((x:string)=>"• "+x);
   const explanationLines=(note.explanation||[]).map((x:string)=>"• "+x);
-  const isEssay=/15\\s*[- ]?mark|long answer|essay|what should i write|answer structure/.test(q);
+  const isEssay=/15\s*[- ]?mark|long answer|essay|what should i write|answer structure/.test(q);
   const isCase=/case|judgment|judgement|precedent|landmark/.test(q);
   const isProvision=/section|article|provision|act|statutory/.test(q);
   const isSimple=/simple|easy|meaning|explain|understand|basics/.test(q);
@@ -107,7 +109,7 @@ export default function Home(){
     ...(note.revision||[]).map((text:string)=>({label:"Revision point",text})),
     {label:"Exam focus",text:note.exam||""},{label:"Malayalam explanation",text:note.ml||""}
    ];
-   const terms=q.replace(/[?.,!]/g," ").split(/\\s+/).filter((word:string)=>word.length>2&&!["what","when","where","which","who","does","this","that","with","from","about","explain","tell","please","give","can","you","the","and","for"].includes(word));
+   const terms=q.replace(/[?.,!]/g," ").split(/\s+/).filter((word:string)=>word.length>2&&!["what","when","where","which","who","does","this","that","with","from","about","explain","tell","please","give","can","you","the","and","for"].includes(word));
    const scored=entries.map(entry=>({...entry,score:terms.reduce((sum:number,term:string)=>sum+((entry.label+" "+entry.text).toLowerCase().includes(term)?1:0),0)})).filter(entry=>entry.score>0).sort((a,b)=>b.score-a.score).slice(0,4);
    setTutorAnswer(scored.length?"Eden's answer — "+question+"\\n\\n"+scored.map(item=>item.label+": "+item.text).join("\\n\\n"):"I couldn't match those exact words. Here is the topic overview to help you: "+(note.summary||topic.title)+"\\n\\nYou can ask me to explain simply, explain case laws, explain statutory provisions or prepare a 15-mark answer.");
   }
